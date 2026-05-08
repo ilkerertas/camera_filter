@@ -1,0 +1,41 @@
+{
+    "type": "object",
+    "description": "Apply texture onto the whole screen.",
+    "required": [
+        "filename"
+    ],
+    "properties": {
+        "filename": {
+            "type": "string",
+            "description": "Path to a texture or a video file. Texture must have reasonable alpha channel or, as in the case of video, it will hide the underlying drawings. Information about supported formats can be find here [image formats](https://docs.banuba.com/far-sdk/tutorials/capabilities/technical_specification#image-formats-support) and [video formats](https://docs.banuba.com/far-sdk/tutorials/capabilities/technical_specification#video-formats-support)"
+        },
+        "rotation": {
+            "type": "integer",
+            "description": "Rotates the foreground clockwise in degrees."
+        },
+        "@blend": {
+            "type": "string",
+            "description": "Apply the corresponding blending mode. Note the leading `@` in the parameter, it is mandatory.",
+            "enum": [
+                "off", 
+                "alpha", 
+                "premul_alpha", 
+                "alpha_rgba", 
+                "screen", 
+                "add", 
+                "multiply", 
+                "min", 
+                "max" 
+            ]
+        },
+        "content_mode": {
+            "type": "string",
+            "description": "Fits the foreground texture inside frame.",
+            "enum": [
+                "scale_to_fill",
+                "fill",
+                "fit"
+            ]
+        }
+    }
+}

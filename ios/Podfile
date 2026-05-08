@@ -1,0 +1,97 @@
+source 'https://github.com/CocoaPods/Specs.git'
+source 'https://github.com/sdk-banuba/banuba-sdk-podspecs.git'
+source 'https://github.com/Banuba/specs.git'
+
+# Banuba SDK requires iOS 15.0+
+platform :ios, '15.0'
+
+$bnb_sdk_version = '~> 1.18.0'
+
+# CocoaPods analytics sends network stats synchronously affecting flutter build latency.
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  generated_xcode_build_settings_path = File.expand_path(File.join('..', 'Flutter', 'Generated.xcconfig'), __FILE__)
+  unless File.exist?(generated_xcode_build_settings_path)
+    raise "#{generated_xcode_build_settings_path} must exist. If you're running pod install manually, make sure flutter pub get is executed first"
+  end
+
+  File.foreach(generated_xcode_build_settings_path) do |line|
+    matches = line.match(/FLUTTER_ROOT\=(.*)/)
+    return matches[1].strip if matches
+  end
+  raise "FLUTTER_ROOT not found in #{generated_xcode_build_settings_path}. Try deleting Generated.xcconfig, then run flutter pub get"
+end
+
+require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelper'), flutter_root)
+
+flutter_ios_podfile_setup
+
+target 'Runner' do
+  use_frameworks!
+  use_modular_headers!
+
+  # Banuba AR model packs — provide bnb-resources (shaders + models)
+  pod 'BNBFaceTracker', $bnb_sdk_version
+  pod 'BNBBackground',  $bnb_sdk_version
+  pod 'BNBLips',        $bnb_sdk_version
+  pod 'BNBSkin',        $bnb_sdk_version
+
+  flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  # ── 1. Standart Flutter + permission_handler ayarları ──────────────────────
+  installer.pods_project.targets.each do |target|
+    flutter_additional_ios_build_settings(target)
+    target.build_configurations.each do |config|
+      config.build_settings['GCC_PREPROCESSOR_DEFINITIONS'] ||= [
+        '$(inherited)',
+        'PERMISSION_CAMERA=1',
+        'PERMISSION_MICROPHONE=1',
+      ]
+    end
+  end
+
+  # ── 2. Runner.xcodeproj'e "Copy Banuba Effects" build phase ekle ───────────
+  # Flutter assets App.framework/flutter_assets/ altına gider.
+  # Banuba SDK ise Runner.app/ altında arar → Runner target'ında kopyalamamız lazım.
+  runner_project_path = installer.sandbox.root.parent.join('Runner.xcodeproj')
+  runner_project = Xcodeproj::Project.open(runner_project_path)
+
+  runner_project.targets.each do |target|
+    next unless target.name == 'Runner'
+
+    # Mevcut phase varsa sil (pod install tekrarlarında duplicate olmasın)
+    target.build_phases.delete_if do |phase|
+      phase.respond_to?(:name) && phase.name == 'Copy Banuba Effects'
+    end
+
+    # Yeni shell script build phase ekle
+    phase = target.new_shell_script_build_phase('Copy Banuba Effects')
+    # SRCROOT = ios/ dizini, bir üstü Flutter proje kökü
+    phase.shell_script = <<~'SCRIPT'
+      set -e
+      EFFECTS_SRC="${SRCROOT}/../assets/effects"
+      EFFECTS_DST="${TARGET_BUILD_DIR}/${CONTENTS_FOLDER_PATH}/effects"
+      if [ -d "$EFFECTS_SRC" ]; then
+        mkdir -p "$EFFECTS_DST"
+        rsync -r --delete "$EFFECTS_SRC/" "$EFFECTS_DST/"
+        echo "✓ Banuba effects copied → $EFFECTS_DST"
+      else
+        echo "⚠ assets/effects/ not found, skipping"
+      fi
+    SCRIPT
+  end
+
+  runner_project.save
+end

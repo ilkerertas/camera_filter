@@ -1,0 +1,4 @@
+framework module BNBEffectPlayer {
+  header "BNBEffectPlayer-Swift.h"
+  requires objc
+}

@@ -1,0 +1,11 @@
+framework module banuba_sdk {
+  umbrella header "banuba_sdk-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+module banuba_sdk.Swift {
+  header "banuba_sdk-Swift.h"
+  requires objc
+}

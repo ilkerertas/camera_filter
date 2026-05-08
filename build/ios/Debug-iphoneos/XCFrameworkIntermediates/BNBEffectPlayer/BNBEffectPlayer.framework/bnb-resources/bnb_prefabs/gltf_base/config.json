@@ -1,0 +1,135 @@
+{
+    "apply_order": 190,
+    "assets": {
+        "attachments": {
+            "gltf_main_color": { "clear": [0, 0, 0, 1], "load_state": "clear", "store_state": "save", "type": "color" }
+        },
+        "faces": {
+            "face:@face_idx": {
+                "index": @face_idx,
+                "mesh" : "face_stream:@face_idx"
+            }
+        },
+        "materials":{
+            "gltf_copy_color": {
+                "path": "/bnb_shaders/bnb/lib/copy_pixels",
+                "samplers": [ { "name": "input_color", "image": "base_main_color" } ],
+                "state": {
+                    "backfaces": false,
+                    "blend": "off",
+                    "colorwrite": true,
+                    "ztest": false,
+                    "zwrite": false
+                }
+            },
+            "mat_cut": {
+                "path": "/bnb_prefabs/gltf_base/shaders/mat_cut",
+                "built_in_samplers": [
+                    "bnb_BONES",
+                    "bnb_UVMORPH_FISHEYE",
+                    "bnb_MORPH"
+                ],
+                "samplers": [
+                    {
+                        "name": "bnb_BONES"
+                    },
+                    {
+                        "name": "bnb_UVMORPH_FISHEYE"
+                    },
+                    {
+                        "name": "bnb_MORPH"
+                    }
+                ],
+                "state": {
+                    "backfaces": false,
+                    "blend": "off",
+                    "colorwrite": false,
+                    "ztest": true,
+                    "zwrite": true
+                }
+            }
+        },
+        "meshes": {
+            "face_stream:@face_idx": "$builtin$meshes/face.stream:@face_idx",
+            "cut": "/bnb_prefabs/gltf_base/meshes/cut.bsm2",
+            "fs_tri": "$builtin$meshes/fs_tri"
+        }
+    },
+    "components": {
+        "face_tracker:@face_idx": {
+            "face": "face:@face_idx",
+            "type": "face_tracker"
+        }
+    },
+    "entities": {
+        "face_tracker:@face_idx": {
+            "components": ["face_tracker:@face_idx"]
+        },
+        "gltf_copy_color_ent": {
+            "components": {
+                "mesh_instance" : {
+                    "mesh": "fs_tri",
+                    "materials": ["gltf_copy_color"]
+                }
+            },
+            "layer": "gltf_copy_color_layer"
+        },
+        "gltf:@face_idx": {
+            "components": {
+                "mesh_instance": {
+                    "@mesh": "",
+                    "@use_physics": false
+                },
+                "transformation_3d": {
+                    "@rotation": [0.0, 0.0, 0.0],
+                    "@scale": [1.0, 1.0, 1.0],
+                    "@translation": [0.0, 0.0, 0.0]
+                }
+            },
+            "layer": "gltf_layer:@face_idx"
+        },
+        "cut:@face_idx": {
+            "components": {
+                "mesh_instance": {
+                    "mesh": "cut",
+                    "use_physics": false,
+                    "materials": ["mat_cut"]
+                }
+            },
+            "layer": "cut_layer:@face_idx"
+        }
+    },
+    "hierarchy": {
+        "face_tracker:@face_idx": [
+            "gltf:@face_idx",
+            "cut:@face_idx"
+        ],
+        "root": [
+            "face_tracker:@face_idx",
+            "gltf_copy_color_ent"
+        ]
+    },
+    "render_list": {
+        "default": [
+            {
+                "layer": "gltf_copy_color_layer",
+                "render_target": "gltf_base_rt"
+            },
+            {
+                "layer": "cut_layer:@face_idx",
+                "render_target": "gltf_base_rt"
+            },
+            {
+                "layer": "gltf_layer:@face_idx",
+                "render_target": "gltf_base_rt"
+            }
+        ]
+    },
+    "render_targets": {
+        "gltf_base_rt": {
+            "attachments": ["gltf_main_color", "base_main_z"],
+            "@samples_count": 1
+        }
+    },
+    "script": "/bnb_prefabs/gltf_base/config.js"
+}

@@ -1,0 +1,1180 @@
+{
+  "layer_shapes" : {
+    "model\/conv2d_4\/BiasAdd" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/conv2d_7\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_9_expand\/BiasAdd" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear" : {
+      "k" : 48,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_4_depthwise\/BiasAdd" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_8_add\/add" : {
+      "k" : 32,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/activation_25\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/add_3\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/multiply_1\/mul" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "input1" : {
+      "k" : 4,
+      "w" : 96,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model\/tf.math.reduce_mean\/Mean" : {
+      "k" : 32,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/tf.math.reduce_mean_2\/Mean" : {
+      "k" : 32,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/block_12_expand\/BiasAdd" : {
+      "k" : 288,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_3_depthwise_prelu\/add" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_3_depthwise\/BiasAdd" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_8_depthwise_prelu\/add" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/conv2d_2\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_1_project\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/depthwise_conv2d_9\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/conv2d_11\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_4_expand_prelu\/add" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/conv2d_21\/BiasAdd" : {
+      "k" : 8,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/block_9_add\/add" : {
+      "k" : 32,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_12_project\/BiasAdd" : {
+      "k" : 48,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/activation_10\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_7_expand\/BiasAdd" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/depthwise_conv2d_7\/BiasAdd" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_10_expand\/BiasAdd" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/activation_9\/Sigmoid" : {
+      "k" : 8,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/add_6\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/activation_12\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_4_project\/BiasAdd" : {
+      "k" : 16,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/activation_17\/Sigmoid" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/block_2_depthwise_prelu\/add" : {
+      "k" : 96,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_7_depthwise_prelu\/add" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/depthwise_conv2d_5\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_6_expand_prelu\/add" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/conv2d_12\/BiasAdd" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/activation_3\/add" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "output1" : {
+      "k" : 1,
+      "w" : 96,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model\/block_7_add\/add" : {
+      "k" : 32,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/activation_6\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_10_expand_prelu\/add" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/add_2\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/activation_14\/add" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_11_add\/add" : {
+      "k" : 48,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_3_project\/BiasAdd" : {
+      "k" : 16,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_5_depthwise\/BiasAdd" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_2_expand_prelu\/add" : {
+      "k" : 96,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_10_project\/BiasAdd" : {
+      "k" : 48,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_4_add\/add" : {
+      "k" : 16,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/activation_20\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_10_depthwise_prelu\/add" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_5_expand\/BiasAdd" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/depthwise_conv2d_3\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/conv2d_14\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/activation_16\/add" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/block_2_project\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/add\/add" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/multiply_3\/mul" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/resizing_2\/resize\/ResizeBilinear_channel_first_upsample_bilinear" : {
+      "k" : 16,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_7_project\/BiasAdd" : {
+      "k" : 32,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_8_expand\/BiasAdd" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_11_expand_prelu\/add" : {
+      "k" : 288,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/concatenate_1\/concat" : {
+      "k" : 32,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/add_9\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/concatenate_5\/concat" : {
+      "k" : 16,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_8_expand_prelu\/add" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/tf.math.reduce_mean_3\/Mean" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/block_11_depthwise\/BiasAdd" : {
+      "k" : 288,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/activation_18\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/resizing_4\/resize\/ResizeBilinear_channel_first_upsample_bilinear" : {
+      "k" : 64,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/depthwise_conv2d_1\/BiasAdd" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_5_add\/add" : {
+      "k" : 16,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_1_depthwise_prelu\/add" : {
+      "k" : 48,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/expanded_conv_project\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_6_depthwise_prelu\/add" : {
+      "k" : 96,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/conv2d_8\/BiasAdd" : {
+      "k" : 8,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/conv2d_16\/BiasAdd" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/block_6_project\/BiasAdd" : {
+      "k" : 32,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/conv2d_5\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/activation\/add" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/activation_24\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/add_5\/add" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_12_expand_prelu\/add" : {
+      "k" : 288,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_2_add\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_3_expand\/BiasAdd" : {
+      "k" : 96,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/conv2d_18\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/conv2d_3\/BiasAdd" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/block_5_project\/BiasAdd" : {
+      "k" : 16,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_10_depthwise\/BiasAdd" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_7_depthwise\/BiasAdd" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/conv2d_10\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_12_depthwise_prelu\/add" : {
+      "k" : 288,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/add_1\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/conv2d_20\/BiasAdd" : {
+      "k" : 8,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/block_6_expand\/BiasAdd" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/depthwise_conv2d\/BiasAdd" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/activation_1\/add" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/conv2d_1\/BiasAdd" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "output2" : {
+      "k" : 1,
+      "w" : 96,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model\/block_6_depthwise\/BiasAdd" : {
+      "k" : 96,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/activation_7\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_9_project\/BiasAdd" : {
+      "k" : 32,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/depthwise_conv2d_8\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_11_expand\/BiasAdd" : {
+      "k" : 288,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/expanded_conv_depthwise\/BiasAdd" : {
+      "k" : 16,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/conv2d_22\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_5_depthwise_prelu\/add" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "conv_transpose_0" : {
+      "k" : 1,
+      "w" : 96,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model\/block_7_expand_prelu\/add" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/tf.math.reduce_mean_1\/Mean" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/add_8\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/Conv1_prelu\/add" : {
+      "k" : 16,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_8_project\/BiasAdd" : {
+      "k" : 32,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/conv2d_19\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_1_expand\/BiasAdd" : {
+      "k" : 48,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/multiply_2\/mul" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_12_depthwise\/BiasAdd" : {
+      "k" : 288,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_3_expand_prelu\/add" : {
+      "k" : 96,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/activation_11\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/depthwise_conv2d_6\/BiasAdd" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/concatenate_2\/concat" : {
+      "k" : 16,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/concatenate_4\/concat" : {
+      "k" : 32,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/depthwise_conv2d_10\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_11_project\/BiasAdd" : {
+      "k" : 48,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_2_depthwise\/BiasAdd" : {
+      "k" : 96,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_4_expand\/BiasAdd" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_12_add\/add" : {
+      "k" : 48,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/add_4\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/activation_13\/add" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_11_depthwise_prelu\/add" : {
+      "k" : 288,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "conv_transpose_1" : {
+      "k" : 1,
+      "w" : 96,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model\/activation_22\/Sigmoid" : {
+      "k" : 8,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/Conv1\/BiasAdd" : {
+      "k" : 16,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_9_depthwise\/BiasAdd" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/depthwise_conv2d_4\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_1_depthwise\/BiasAdd" : {
+      "k" : 48,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/conv2d_13\/BiasAdd" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_9_expand_prelu\/add" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/conv2d_23\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/activation_15\/add" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/block_4_depthwise_prelu\/add" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear" : {
+      "k" : 64,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/block_9_depthwise_prelu\/add" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/depthwise_conv2d_11\/BiasAdd" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_8_depthwise\/BiasAdd" : {
+      "k" : 192,
+      "w" : 6,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 6
+    },
+    "model\/block_5_expand_prelu\/add" : {
+      "k" : 96,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/multiply\/mul" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/activation_21\/add" : {
+      "k" : 8,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/conv2d\/BiasAdd" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/activation_4\/Sigmoid" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/depthwise_conv2d_2\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/conv2d_15\/BiasAdd" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/conv2d_6\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/conv2d_9\/BiasAdd" : {
+      "k" : 8,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/expanded_conv_depthwise_prelu\/add" : {
+      "k" : 16,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_1_expand_prelu\/add" : {
+      "k" : 48,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/block_2_expand\/BiasAdd" : {
+      "k" : 96,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/activation_2\/add" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/activation_5\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/activation_23\/add" : {
+      "k" : 8,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/add_7\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/activation_8\/add" : {
+      "k" : 8,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model\/resizing_5\/resize\/ResizeBilinear_channel_first_upsample_bilinear" : {
+      "k" : 16,
+      "w" : 48,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model\/activation_19\/add" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model\/concatenate\/concat" : {
+      "k" : 64,
+      "w" : 12,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model\/conv2d_17\/BiasAdd" : {
+      "k" : 16,
+      "w" : 24,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    }
+  }
+}

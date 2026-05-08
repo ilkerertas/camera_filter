@@ -1,0 +1,74 @@
+PODS:
+  - banuba_sdk (3.1.0):
+    - BNBSdkApi (~> 1.18.0)
+    - Flutter
+  - BNBBackground (1.18.1):
+    - BNBEffectPlayer (= 1.18.1)
+    - BNBScripting (= 1.18.1)
+    - BNBSdkCore (= 1.18.1)
+  - BNBEffectPlayer (1.18.1)
+  - BNBFaceTracker (1.18.1):
+    - BNBEffectPlayer (= 1.18.1)
+    - BNBScripting (= 1.18.1)
+    - BNBSdkCore (= 1.18.1)
+  - BNBLips (1.18.1):
+    - BNBEffectPlayer (= 1.18.1)
+    - BNBFaceTracker (= 1.18.1)
+    - BNBScripting (= 1.18.1)
+    - BNBSdkCore (= 1.18.1)
+  - BNBScripting (1.18.1)
+  - BNBSdkApi (1.18.1):
+    - BNBSdkCore (= 1.18.1)
+  - BNBSdkCore (1.18.1)
+  - BNBSkin (1.18.1):
+    - BNBEffectPlayer (= 1.18.1)
+    - BNBScripting (= 1.18.1)
+    - BNBSdkCore (= 1.18.1)
+  - Flutter (1.0.0)
+  - permission_handler_apple (9.3.0):
+    - Flutter
+
+DEPENDENCIES:
+  - banuba_sdk (from `.symlinks/plugins/banuba_sdk/ios`)
+  - BNBBackground (~> 1.18.0)
+  - BNBFaceTracker (~> 1.18.0)
+  - BNBLips (~> 1.18.0)
+  - BNBSkin (~> 1.18.0)
+  - Flutter (from `Flutter`)
+  - permission_handler_apple (from `.symlinks/plugins/permission_handler_apple/ios`)
+
+SPEC REPOS:
+  https://github.com/sdk-banuba/banuba-sdk-podspecs.git:
+    - BNBBackground
+    - BNBEffectPlayer
+    - BNBFaceTracker
+    - BNBLips
+    - BNBScripting
+    - BNBSdkApi
+    - BNBSdkCore
+    - BNBSkin
+
+EXTERNAL SOURCES:
+  banuba_sdk:
+    :path: ".symlinks/plugins/banuba_sdk/ios"
+  Flutter:
+    :path: Flutter
+  permission_handler_apple:
+    :path: ".symlinks/plugins/permission_handler_apple/ios"
+
+SPEC CHECKSUMS:
+  banuba_sdk: 002d04b654433bd6503363ec8125c716083b504e
+  BNBBackground: 39c8aad96551a97cf9a1c0f19d12cba6ca8621e9
+  BNBEffectPlayer: 723570f96c333e763ebb1699ff75312ef3798774
+  BNBFaceTracker: dfa8c6ed8780a69ff1802257b42f6f0d82145d20
+  BNBLips: 8b1ef73ba993a8b759abf4a46576cd8747575560
+  BNBScripting: 0fb394d6af2e8fa8bd284b16dedd88b00cb15d9d
+  BNBSdkApi: 722795c8fc286f1ec43bf1116db72b4f34c99caa
+  BNBSdkCore: 5f24c8ee1c1694c5cd4f83095be8dbd742be507f
+  BNBSkin: 32d8ba2d343cc369cc560cdfc9ae86af705739a0
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  permission_handler_apple: 4ed2196e43d0651e8ff7ca3483a069d469701f2d
+
+PODFILE CHECKSUM: abb6f338e0068060967ad5432bd371d4045a4573
+
+COCOAPODS: 1.16.2

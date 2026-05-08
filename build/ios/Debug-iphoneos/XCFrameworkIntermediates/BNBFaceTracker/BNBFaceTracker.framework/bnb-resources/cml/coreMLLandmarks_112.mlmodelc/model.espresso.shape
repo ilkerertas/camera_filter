@@ -1,0 +1,1670 @@
+{
+  "layer_shapes" : {
+    "model_2\/stack3_block2_output_hard_swish\/truediv" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack6_block2_output_hard_swish\/truediv" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack3_block2_MB_dw_hard_swish\/mul" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block2_MB_pw_conv\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block3_output_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block2_MB_pw_conv\/BiasAdd" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stem_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack6_block2_MB_dw_hard_swish\/Relu6" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack2_block1_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block5_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block2_output_hard_swish\/mul" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block3_output_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block1_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block2_MB_dw_\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_se_hard_sigmoid_torch\/clip_by_value\/Minimum\/y" : {
+      "k" : 1,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 1,
+      "h" : 1
+    },
+    "model_2\/stack1_block1_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack2_block2_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block5_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack1_block1_MB_dw_hard_swish\/add" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack1_block1_output_hard_swish\/mul" : {
+      "k" : 16,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack2_block2_output_hard_swish\/add" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack3_block1_output_hard_swish\/mul" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block3_MB_dw_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block1_output_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block3_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block1_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block2_se_hard_sigmoid_torch\/clip_by_value\/Minimum" : {
+      "k" : 256,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/face\/BiasAdd" : {
+      "k" : 1,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack6_block1_se_relu\/Relu" : {
+      "k" : 32,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack1_block1_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 16,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack1_block1_output_hard_swish\/add" : {
+      "k" : 16,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack3_block1_output_hard_swish\/add" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block1_output_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block1_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block2_MB_pw_conv\/BiasAdd" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack3_block2_MB_pw_conv\/BiasAdd" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block3_output_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block1_MB_dw_hard_swish\/add" : {
+      "k" : 16,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block3_MB_dw_\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block2_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block3_MB_dw_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block2_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block2_output_hard_swish\/mul" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stem_hard_swish\/truediv" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/tf.math.reduce_mean\/Mean" : {
+      "k" : 128,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack6_block1_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack3_block1_MB_dw_hard_swish\/add" : {
+      "k" : 32,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block1_output_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block5_output_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block5_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block2_output_hard_swish\/add" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack6_block2_se_relu\/Relu" : {
+      "k" : 64,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack1_block1_MB_dw_hard_swish\/truediv" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack3_block2_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack2_block2_output_hard_swish\/truediv" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack3_block1_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 32,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack6_block1_se_hard_sigmoid_torch\/add" : {
+      "k" : 128,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stem_hard_swish\/add" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack5_block2_MB_dw_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block1_MB_dw_hard_swish\/truediv" : {
+      "k" : 16,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block2_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block1_output_hard_swish\/Relu6" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block5_MB_dw_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block5_output_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block2_MB_dw_hard_swish\/truediv" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block4_MB_dw_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block1_MB_dw_\/BiasAdd" : {
+      "k" : 32,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stem_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack3_block2_MB_dw_hard_swish\/truediv" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack6_block2_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack6_block2_MB_dw_hard_swish\/mul" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block4_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block1_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack6_block2_output_hard_swish\/Relu6" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block1_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack1_block1_output_hard_swish\/truediv" : {
+      "k" : 16,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack4_block1_output_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack4_block1_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 64,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block5_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block2_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block5_MB_pw_conv\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block2_output_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "input1" : {
+      "k" : 3,
+      "w" : 112,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 112
+    },
+    "model_2\/stack2_block2_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block5_MB_dw_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack1_block1_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 16,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack3_block2_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack4_block1_MB_dw_hard_swish\/add" : {
+      "k" : 64,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block4_MB_dw_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block2_output_hard_swish\/Relu6" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block4_MB_dw_\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack4_block1_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 64,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stem_conv\/BiasAdd" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack5_block5_MB_dw_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block1_MB_dw_hard_swish\/truediv" : {
+      "k" : 32,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block1_MB_dw_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack4_block1_MB_dw_hard_swish\/truediv" : {
+      "k" : 64,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block1_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block4_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block1_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 16,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack6_block1_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack6_block2_se_hard_sigmoid_torch\/clip_by_value\/Minimum\/y" : {
+      "k" : 1,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 1,
+      "h" : 1
+    },
+    "model_2\/stack5_block4_MB_dw_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block4_output_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block1_MB_dw_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block2_MB_dw_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_MB_dw_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block4_output_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_MB_dw_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block3_MB_dw_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block2_MB_dw_hard_swish\/add" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack3_block2_MB_dw_\/BiasAdd" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack1_block1_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack6_block2_MB_dw_hard_swish\/truediv" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack3_block2_output_hard_swish\/mul" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block3_MB_pw_conv\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/tf.math.reduce_mean_2\/Mean" : {
+      "k" : 256,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack5_block2_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block1_MB_dw_\/BiasAdd" : {
+      "k" : 16,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack2_block1_output_hard_swish\/mul" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack3_block2_MB_dw_hard_swish\/add" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack3_block2_output_hard_swish\/add" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block2_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack4_block1_output_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_MB_pw_conv\/BiasAdd" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack6_block1_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block2_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_se_out\/mul" : {
+      "k" : 128,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block3_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack4_block1_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 64,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block3_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block1_output_hard_swish\/add" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack1_block1_MB_dw_hard_swish\/mul" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack5_block5_MB_dw_\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack4_block1_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block2_se_hard_sigmoid_torch\/add" : {
+      "k" : 256,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack5_block3_MB_dw_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block2_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack3_block1_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 32,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack1_block1_output_hard_swish\/Relu6" : {
+      "k" : 16,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack6_block1_MB_dw_\/BiasAdd" : {
+      "k" : 128,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack2_block2_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block4_output_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block2_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/face\/Sigmoid" : {
+      "k" : 1,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack5_block2_output_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block2_MB_dw_\/BiasAdd" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack6_block2_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack6_block2_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack2_block1_MB_dw_hard_swish\/mul" : {
+      "k" : 16,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "output1" : {
+      "k" : 201,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack5_block4_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack4_block1_output_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block2_output_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_output_hard_swish\/mul" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack1_block1_MB_pw_conv\/BiasAdd" : {
+      "k" : 16,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack2_block1_MB_pw_conv\/BiasAdd" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack3_block1_MB_pw_conv\/BiasAdd" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack4_block1_MB_pw_conv\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block1_MB_pw_conv\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block3_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block3_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stem_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack5_block2_output_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block1_output_hard_swish\/truediv" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack1_block1_MB_dw_\/BiasAdd" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack6_block1_output_hard_swish\/truediv" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack4_block1_output_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack4_block1_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block1_MB_dw_hard_swish\/mul" : {
+      "k" : 32,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack6_block1_output_hard_swish\/add" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block5_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block3_output_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block2_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack6_block2_se_hard_sigmoid_torch\/clip_by_value" : {
+      "k" : 256,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/output2\/BiasAdd" : {
+      "k" : 200,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack6_block1_se_hard_sigmoid_torch\/clip_by_value\/y" : {
+      "k" : 1,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 1,
+      "h" : 1
+    },
+    "model_2\/stack1_block1_MB_dw_hard_swish\/Relu6" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/tf.math.reduce_mean_1\/Mean" : {
+      "k" : 256,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack4_block1_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block1_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack2_block2_output_hard_swish\/Relu6" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block4_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block2_MB_dw_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block4_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block5_MB_dw_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block1_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack2_block1_MB_dw_hard_swish\/Relu6" : {
+      "k" : 16,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack1_block1_output_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 16,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack5_block1_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block2_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack2_block1_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 16,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack4_block1_MB_dw_hard_swish\/Relu6" : {
+      "k" : 64,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block2_MB_dw_hard_swish\/add" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack6_block2_MB_dw_\/BiasAdd" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack2_block2_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack2_block1_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 16,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack6_block1_output_hard_swish\/Relu6" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack3_block1_MB_dw_hard_swish\/Relu6" : {
+      "k" : 32,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack6_block1_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack4_block1_MB_dw_hard_swish\/mul" : {
+      "k" : 64,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block1_MB_dw_\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stem_hard_swish\/mul" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack6_block2_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack2_block2_MB_dw_hard_swish\/Relu6" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block1_MB_dw_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block2_MB_dw_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block2_se_hard_sigmoid_torch\/clip_by_value\/y" : {
+      "k" : 1,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 1,
+      "h" : 1
+    },
+    "model_2\/stack3_block1_output_hard_swish\/Relu6" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block1_MB_dw_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stem_hard_swish\/Relu6" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    },
+    "model_2\/stack5_block3_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block4_output_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_se_hard_sigmoid_torch\/clip_by_value" : {
+      "k" : 128,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack5_block4_MB_dw_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block2_se_out\/mul" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack6_block2_output_hard_swish\/Relu6__relu6_neg__" : {
+      "k" : 256,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack3_block2_MB_dw_hard_swish\/Relu6" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack3_block2_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 64,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack6_block1_MB_dw_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block4_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack3_block1_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 32,
+      "w" : 14,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 14
+    },
+    "model_2\/stack5_block5_output_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_MB_dw_hard_swish\/mul" : {
+      "k" : 128,
+      "w" : 4,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 4
+    },
+    "model_2\/stack5_block2_MB_dw_hard_swish\/Relu6" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block2_MB_dw_hard_swish\/mul" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack2_block1_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block5_output_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block4_MB_pw_conv\/BiasAdd" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack5_block1_MB_dw_hard_swish\/Relu6__relu6_threshold6__" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack6_block1_se_hard_sigmoid_torch\/clip_by_value\/Minimum" : {
+      "k" : 128,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/stack5_block5_output_hard_swish\/add" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack2_block1_output_hard_swish\/truediv" : {
+      "k" : 32,
+      "w" : 28,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 28
+    },
+    "model_2\/stack5_block1_output_hard_swish\/truediv" : {
+      "k" : 128,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack4_block1_MB_dw_\/BiasAdd" : {
+      "k" : 64,
+      "w" : 7,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 7
+    },
+    "model_2\/stack1_block1_MB_dw_hard_swish\/Relu6__relu6_relu__" : {
+      "k" : 8,
+      "w" : 56,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 56
+    }
+  }
+}

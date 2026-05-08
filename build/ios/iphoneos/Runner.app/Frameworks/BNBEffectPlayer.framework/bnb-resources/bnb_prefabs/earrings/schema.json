@@ -1,0 +1,152 @@
+{
+    "type": "object",
+    "description": "Place two 3D models of earring in GLTF format on the each ear.",
+    "required": [
+        "@mesh_left",
+        "@mesh_right"
+    ],
+    "properties": {
+        "@mesh_left": {
+            "type": "string",
+            "description": "Path to the GLTF model of left earring. Note the leading `@` in the parameter, it is mandatory. Supported formats: `.glb`, `.gltf`. Note that all included files, such as GLTF model, shaders, textures, sounds (if there are any), must be located in one folder."
+        },
+        "@mesh_right": {
+            "type": "string",
+            "description": "Path to the GLTF model of right earring. Note the leading `@` in the parameter, it is mandatory. Supported formats: `.glb`, `.gltf`. Note that all included files, such as GLTF model, shaders, textures, sounds (if there are any), must be located in one folder."
+        },
+        "@use_physics": {
+            "type": "boolean",
+            "default": false,
+            "description": "Load GLTF models with physics simulation. Note the leading `@` in the parameter, it is mandatory."
+        },
+        "left": {
+            "type": "object",
+            "description": "Container with states of the left earring.",
+            "properties": {
+                "scale": {
+                    "type": "object",
+                    "description": "Sets scale along _X_, _Y_, _Z_ axes for the left earring."
+                },
+                "translation": {
+                    "type": "string",
+                    "default": "0 0 0",
+                    "description": "Translate the model of the left earring along _X_, _Y_, _Z_ axes (in millimetres)."
+                },
+                "rotation": {
+                    "type": "string",
+                    "default": "-90 0 0",
+                    "description": "Rotation angles (in degrees) of the left earring over _X_, _Y_, _Z_ axes. Note the default value."
+                },
+                "gravity": {
+                    "type": "object",
+                    "default": "0 0 0",
+                    "description": "Sets gravitation vector along _X_, _Y_, _Z_ axes for the left earring."
+                },
+                "dumping": {
+                    "type": "object",
+                    "default": 0.99,
+                    "description": "Damping parameter for physics simulation of the left earring, good values usually are in [0.9-1.0] range."
+                },
+                "bones": {
+                    "type": "object",
+                    "description": "It sets the bones' inverse mass for the left earring. The object, where the key is the bone's name and the parameter is the inverse mass."
+                },
+                "animation": {
+                    "type": "object",
+                    "description": "Play animation from GLTF file of the left earring.",
+                    "properties": {
+                        "name": {
+                            "type": "string",
+                            "default": "",
+                            "description": "Animation to play from GLTF file."
+                        },
+                        "mode": {
+                            "type": "string",
+                            "enum": [
+                                "off",
+                                "loop",
+                                "once",
+                                "once_reversed",
+                                "fixed"
+                            ],
+                            "dafault": "loop",
+                            "description": "How to play animation selected by 'name'"
+                        },
+                        "seek_position": {
+                            "type": "integer",
+                            "default": 0,
+                            "description": "Where to start animation relatively from the start position (in ms)"
+                        }
+                    }
+                }
+            }
+        },
+        "right": {
+            "type": "object",
+            "description": "Container with states for the right earring",
+            "properties": {
+                "scale": {
+                    "type": "object",
+                    "description": "Sets scale along _X_, _Y_, _Z_ axes for the right earring."
+                },
+                "translation": {
+                    "type": "string",
+                    "default": "0 0 0",
+                    "description": "Translate the model of the right earring along _X_, _Y_, _Z_ axes (in millimetres)."
+                },
+                "rotation": {
+                    "type": "string",
+                    "default": "-90 0 0",
+                    "description": "Rotation angles (in degrees) of the right earring over _X_, _Y_, _Z_ axes. Note the default value."
+                },
+                "gravity": {
+                    "type": "object",
+                    "default": "0 0 0",
+                    "description": "Sets gravitation vector along _X_, _Y_, _Z_ axes for the right earring."
+                },
+                "dumping": {
+                    "type": "object",
+                    "default": 0.99,
+                    "description": "Damping parameter for physics simulation of the right earring, good values usually are in [0.9-1.0] range."
+                },
+                "bones": {
+                    "type": "object",
+                    "description": "It sets the bones' inverse mass for the right earring. The object, where the key is the bone's name and the parameter is the inverse mass."
+                },
+                "animation": {
+                    "type": "object",
+                    "description": "Play animation from GLTF file of right earring.",
+                    "properties": {
+                        "name": {
+                            "type": "string",
+                            "default": "",
+                            "description": "Animation to play from GLTF file."
+                        },
+                        "mode": {
+                            "type": "string",
+                            "enum": [
+                                "off",
+                                "loop",
+                                "once",
+                                "once_reversed",
+                                "fixed"
+                            ],
+                            "dafault": "loop",
+                            "description": "How to play animation selected by 'name'"
+                        },
+                        "seek_position": {
+                            "type": "integer",
+                            "default": 0,
+                            "description": "Where to start animation relatively from the start position (in ms)"
+                        }
+                    }
+                }
+            }
+        },
+        "bones_in_mv_space": {
+            "type": "boolean",
+            "default": false,
+            "description": "Sets bones in MV space."
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "type": "object",
+    "description": "Enable bokeh effect for background.",
+    "properties": {
+        "samples": {
+            "type": "number",
+            "maximum": 24,
+            "minimum": 8,
+            "description": "Samples amount in the range [8, 24]. Higher value - stronger bokeh."
+        }
+    }
+}

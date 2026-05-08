@@ -1,0 +1,4 @@
+framework module BNBBackground {
+  header "BNBBackground-Swift.h"
+  requires objc
+}

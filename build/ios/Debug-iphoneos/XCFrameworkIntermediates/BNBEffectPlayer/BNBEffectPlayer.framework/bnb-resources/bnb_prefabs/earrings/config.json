@@ -1,0 +1,188 @@
+{
+    "apply_order": 193,
+    "assets": {
+        "attachments": {
+            "earrings_main_color": {
+                "type": "color"
+            }
+        },
+        "faces": {
+            "face:@face_idx": {
+                "index": @face_idx,
+                "mesh" : "face_stream:@face_idx"
+            }
+        },
+        "materials": {
+            "earrings_copy_color": {
+                "path": "/bnb_shaders/bnb/lib/copy_pixels",
+                "samplers": [ 
+                    { 
+                        "name": "input_color",
+                        "image": "base_main_color"
+                    } 
+                ],
+                "state": {
+                    "backfaces": false,
+                    "blend": "off",
+                    "colorwrite": true,
+                    "ztest": false,
+                    "zwrite": false
+                }
+            },
+            "earrings_mat_cut": {
+                "path": "/bnb_prefabs/earrings/shaders/mat_cut",
+                "built_in_samplers": [
+                    "bnb_BONES",
+                    "bnb_UVMORPH_FISHEYE",
+                    "bnb_MORPH"
+                ],
+                "samplers": [
+                    {
+                        "name": "bnb_BONES"
+                    }
+                ],
+                "state": {
+                    "backfaces": false,
+                    "blend": "off",
+                    "colorwrite": false,
+                    "ztest": true,
+                    "zwrite": true
+                }
+            },
+            "earrings_copy_result": {
+                "path": "/bnb_shaders/bnb/lib/copy_pixels",
+                "samplers": [ 
+                    { 
+                        "name": "input_color",
+                        "image": "earrings_main_color" 
+                    } 
+                ],
+                "state": {
+                    "backfaces": false,
+                    "blend": "off",
+                    "colorwrite": true,
+                    "ztest": false,
+                    "zwrite": false
+                }
+            }
+        },
+        "meshes": {
+            "face_stream:@face_idx": "$builtin$meshes/face.stream:@face_idx",
+            "cut": "/bnb_prefabs/gltf_base/meshes/cut.bsm2",
+            "fs_tri": "$builtin$meshes/fs_tri"
+        }
+    },
+    "components": {
+        "face_tracker:@face_idx": {
+            "face": "face:@face_idx",
+            "type": "face_tracker"
+        }
+    },    
+    "entities": {
+        "face_tracker:@face_idx": {
+            "components": ["face_tracker:@face_idx"]
+        },
+        "earrings_copy_color_ent": {
+            "components": {
+                "mesh_instance" : {
+                    "mesh": "fs_tri",
+                    "materials": ["earrings_copy_color"]
+                }
+            },
+            "layer": "earrings_copy_color_layer"
+        },
+        "left": {
+            "components": {
+                "mesh_instance": {
+                    "@mesh_left": "",
+                    "@use_physics": true
+                },
+                "transformation_3d": {
+                    "@rotation": [0.0, 0.0, 0.0],
+                    "@scale": [1.0, 1.0, 1.0],
+                    "@translation": [0.0, 0.0, 0.0]
+                }
+            },
+            "layer": "left"
+        },
+        "right": {
+            "components": {
+                "mesh_instance": {
+                    "@mesh_right": "",
+                    "@use_physics": true
+                },
+                "transformation_3d": {
+                    "@rotation": [0.0, 0.0, 0.0],
+                    "@scale": [1.0, 1.0, 1.0],
+                    "@translation": [0.0, 0.0, 0.0]
+                }
+            },
+           "layer": "right"
+        },
+        "earrings_cut:@face_idx": {
+            "components": {
+                "mesh_instance": {
+                    "mesh": "cut",
+                    "use_physics": false,
+                    "materials": ["earrings_mat_cut"]
+                }
+            },
+            "layer": "earrings_cut:@face_idx"
+        },
+        "earrings_copy_result_ent": {
+            "components": {
+                "mesh_instance" : {
+                    "mesh": "fs_tri",
+                    "materials": ["earrings_copy_result"]
+                }
+            },
+            "layer": "earrings_copy_result_layer"
+        }
+    },
+    "hierarchy": {
+        "face_tracker:@face_idx": [
+            "right",
+            "left",
+            "earrings_cut:@face_idx"
+        ],
+        "root": [
+            "face_tracker:@face_idx",
+            "earrings_copy_color_ent",
+            "earrings_copy_result_ent"
+        ]
+    },
+    "render_list": {
+        "default": [
+            {
+                "layer": "earrings_copy_color_layer",
+                "render_target": "earrings_rt"
+            },
+            {
+                "layer": "earrings_cut:@face_idx",
+                "render_target": "earrings_rt"
+            },
+            {
+                "layer": "left",
+                "render_target": "earrings_rt"
+            },
+            {
+                "layer": "right",
+                "render_target": "earrings_rt"
+            },
+            {
+                "layer": "earrings_copy_result_layer",
+                "render_target": "base_rt"
+            }
+        ]
+    },
+    "render_targets": {
+        "earrings_rt": {
+            "attachments": [
+                "earrings_main_color",
+                "base_main_z"
+            ],
+            "@samples_count": 4
+        }
+    },
+    "script": "/bnb_prefabs/earrings/script/config.js"
+}

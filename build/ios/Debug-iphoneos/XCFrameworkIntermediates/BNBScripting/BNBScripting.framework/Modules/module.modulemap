@@ -1,0 +1,4 @@
+framework module BNBScripting {
+  header "BNBScripting-Swift.h"
+  requires objc
+}

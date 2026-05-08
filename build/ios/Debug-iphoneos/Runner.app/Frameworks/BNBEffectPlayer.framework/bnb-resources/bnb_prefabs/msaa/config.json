@@ -1,0 +1,6 @@
+{
+    "apply_order": 15,
+    "depends": "gltf",
+
+    "script": "/bnb_prefabs/msaa/config.js"
+}

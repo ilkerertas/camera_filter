@@ -1,0 +1,37 @@
+{
+    "type": "object",
+    "description": "Text message on the screen.",
+    "required": [
+        "text"
+    ],
+    "properties": {
+        "text": {
+            "type": "string",
+            "description": "Message will be displayed."
+        },
+        "font": {
+            "type": "string",
+            "description": "Path to the font file. Supported formats: `.otf`, `.otc`, `.ttf`, `.ttc`"
+        },
+        "color": {
+            "type": "string",
+            "default": "1 1 1 1",
+            "description": "Color of the text. Multiple hints support only one color and it must be set manually for each hint."
+        },
+        "size": {
+            "type": "string",
+            "default": "30 10",
+            "description": "Size (in percents of screen size) of the text area X, Y."
+        },
+        "translation": {
+            "type": "string",
+            "default": "0 0",
+            "description": "Translate the center of hint relativly the center of screen along X, Y axes in percents of screen size."
+        },
+        "rotation": {
+            "type": "string",
+            "default": "0 0 0",
+            "description": "Rotation angles (in degrees) only over _Z_ axes."
+        }
+    }
+}

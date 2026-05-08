@@ -1,0 +1,1124 @@
+{
+  "layer_shapes" : {
+    "model_2\/add\/add" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_21\/activation_7\/mul" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_4\/squeeze_excite\/Conv_1\/BiasAdd" : {
+      "k" : 96,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_84\/Sigmoid" : {
+      "k" : 24,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "input1" : {
+      "k" : 3,
+      "w" : 320,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 192
+    },
+    "model_2\/activation_13\/Relu" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_18\/activation_4\/add" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_90\/Relu" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/expanded_conv_3\/squeeze_excite\/Conv_1\/BiasAdd" : {
+      "k" : 72,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_16\/activation_2\/Relu6__relu6_neg__" : {
+      "k" : 192,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_85\/Relu" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/activation_79\/Relu" : {
+      "k" : 8,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/up_sampling2d\/resize\/ResizeNearestNeighbor_channel_first_resize" : {
+      "k" : 64,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_17\/activation_3\/Relu6" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_7\/expand\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation\/activation\/truediv" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_19\/activation_5\/Relu6__relu6_threshold6__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_22\/activation_8\/add" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_1\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/conv2d_4\/BiasAdd" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/conv2d_6\/BiasAdd" : {
+      "k" : 24,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_9\/Relu" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_10\/Relu" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/add_4\/add" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_21\/activation_7\/Relu6__relu6_neg__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/add_2\/add" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/activation_82\/Relu" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_20\/activation_6\/add" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/concatenate_3\/concat" : {
+      "k" : 32,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_20\/activation_6\/Relu6__relu6_threshold6__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "input2" : {
+      "k" : 1,
+      "w" : 320,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 192
+    },
+    "model_2\/activation_22\/activation_8\/Relu6" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_18\/activation_4\/mul" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_15\/activation_1\/truediv" : {
+      "k" : 192,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/expanded_conv_5\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 32,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_18\/activation_4\/Relu6__relu6_neg__" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_17\/activation_3\/truediv" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_15\/activation_1\/Relu6__relu6_threshold6__" : {
+      "k" : 192,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_15\/activation_1\/Relu6" : {
+      "k" : 192,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear" : {
+      "k" : 24,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_7\/Relu" : {
+      "k" : 72,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/conv2d_9\/BiasAdd" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_22\/activation_8\/mul" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_4\/squeeze_excite\/Relu\/Relu" : {
+      "k" : 24,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation\/activation\/mul" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/expanded_conv_2\/Add\/add" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/activation_16\/activation_2\/Relu6__relu6_relu__" : {
+      "k" : 192,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_8\/expand\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_17\/activation_3\/Relu6__relu6_relu__" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_8\/Sigmoid" : {
+      "k" : 72,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_18\/activation_4\/Relu6__relu6_relu__" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_89\/Sigmoid" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_19\/activation_5\/Relu6__relu6_relu__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_9\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 64,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "output" : {
+      "k" : 1,
+      "w" : 320,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 192
+    },
+    "model_2\/activation_20\/activation_6\/truediv" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_18\/activation_4\/Relu6" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_6\/Relu" : {
+      "k" : 72,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/expanded_conv_6\/depthwise\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 192,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear" : {
+      "k" : 96,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/activation_20\/activation_6\/mul" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_22\/activation_8\/truediv" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/Conv\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_11\/Sigmoid" : {
+      "k" : 96,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_92\/Relu" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_86\/Relu" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/expanded_conv_5\/squeeze_excite\/Relu\/Relu" : {
+      "k" : 24,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/global_average_pooling2d\/Mean" : {
+      "k" : 72,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_22\/activation_8\/Relu6__relu6_neg__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_5\/Relu" : {
+      "k" : 72,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/activation_17\/activation_3\/add" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_12\/Relu" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/global_average_pooling2d_4\/Mean" : {
+      "k" : 32,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/concatenate_2\/concat" : {
+      "k" : 48,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/activation_4\/Relu" : {
+      "k" : 72,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/activation_15\/activation_1\/add" : {
+      "k" : 192,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/expanded_conv_4\/Add\/add" : {
+      "k" : 32,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/expanded_conv_7\/Add\/add" : {
+      "k" : 64,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_3\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 32,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_16\/activation_2\/Relu6" : {
+      "k" : 192,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_17\/activation_3\/Relu6__relu6_threshold6__" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/batch_normalization_6\/FusedBatchNormV3_nchw" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/activation_15\/activation_1\/Relu6__relu6_neg__" : {
+      "k" : 192,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_21\/activation_7\/Relu6__relu6_threshold6__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_9\/expand\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_3\/Relu" : {
+      "k" : 64,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/batch_normalization_2\/FusedBatchNormV3_nchw" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_81\/Relu" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/expanded_conv_4\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 32,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_16\/activation_2\/Relu6__relu6_threshold6__" : {
+      "k" : 192,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_17\/activation_3\/mul" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_8\/Add\/add" : {
+      "k" : 64,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/global_average_pooling2d_3\/Mean" : {
+      "k" : 48,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/expanded_conv_3\/squeeze_excite\/Relu\/Relu" : {
+      "k" : 24,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/expanded_conv_5\/squeeze_excite\/Mul\/mul" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_2\/Relu" : {
+      "k" : 64,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/depthwise_conv2d_6\/depthwisex" : {
+      "k" : 1,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_20\/activation_6\/Relu6__relu6_neg__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv\/Add\/add" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_88\/Relu" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_19\/activation_5\/truediv" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/conv2d_transpose\/BiasAdd" : {
+      "k" : 1,
+      "w" : 320,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 192
+    },
+    "model_2\/activation_15\/activation_1\/mul" : {
+      "k" : 192,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/multiply\/mul" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/expanded_conv_8\/depthwise\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_8\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 64,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_1\/Relu" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/add_5\/add" : {
+      "k" : 1,
+      "w" : 320,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 192
+    },
+    "model_2\/expanded_conv_9\/Add\/add" : {
+      "k" : 64,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_17\/activation_3\/Relu6__relu6_neg__" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_21\/activation_7\/truediv" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/add_3\/add" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/up_sampling2d_1\/resize\/ResizeNearestNeighbor_channel_first_resize" : {
+      "k" : 8,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/expanded_conv_9\/depthwise\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_15\/activation_1\/Relu6__relu6_relu__" : {
+      "k" : 192,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/add_1\/add" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/global_average_pooling2d_2\/Mean" : {
+      "k" : 96,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/concatenate_1\/concat" : {
+      "k" : 104,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_91\/Relu" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_19\/activation_5\/add" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation\/activation\/Relu6__relu6_relu__" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/expanded_conv_4\/squeeze_excite\/Mul\/mul" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_20\/activation_6\/Relu6__relu6_relu__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_20\/activation_6\/Relu6" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_21\/activation_7\/Relu6__relu6_relu__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation\/activation\/add" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation\/activation\/Relu6" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_22\/activation_8\/Relu6__relu6_relu__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_16\/activation_2\/add" : {
+      "k" : 192,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation\/activation\/Relu6__relu6_threshold6__" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/batch_normalization_10\/FusedBatchNormV3_nchw" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation\/activation\/Relu6__relu6_neg__" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/activation_19\/activation_5\/Relu6__relu6_neg__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_18\/activation_4\/Relu6__relu6_threshold6__" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/multiply_1\/mul" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    },
+    "model_2\/expanded_conv_2\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/activation_83\/Relu" : {
+      "k" : 24,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/global_average_pooling2d_1\/Mean" : {
+      "k" : 96,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_78\/Relu" : {
+      "k" : 8,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_22\/activation_8\/Relu6__relu6_threshold6__" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/conv2d_transpose_1\/BiasAdd" : {
+      "k" : 1,
+      "w" : 320,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 192
+    },
+    "model_2\/activation_21\/activation_7\/add" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_14\/Sigmoid" : {
+      "k" : 96,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/activation_19\/activation_5\/mul" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_3\/squeeze_excite\/Mul\/mul" : {
+      "k" : 72,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/conv2d_11\/BiasAdd" : {
+      "k" : 16,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/expanded_conv_6\/expand\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 192,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/expanded_conv_6\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 64,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_16\/activation_2\/truediv" : {
+      "k" : 192,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_16\/activation_2\/mul" : {
+      "k" : 192,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_80\/Relu" : {
+      "k" : 96,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_18\/activation_4\/truediv" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_5\/squeeze_excite\/Conv_1\/BiasAdd" : {
+      "k" : 96,
+      "w" : 1,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 1
+    },
+    "model_2\/expanded_conv_5\/Add\/add" : {
+      "k" : 32,
+      "w" : 40,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 24
+    },
+    "model_2\/activation_19\/activation_5\/Relu6" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv_7\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 64,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_21\/activation_7\/Relu6" : {
+      "k" : 144,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/activation_87\/Relu" : {
+      "k" : 24,
+      "w" : 80,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 48
+    },
+    "model_2\/expanded_conv_7\/depthwise\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 160,
+      "w" : 20,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 12
+    },
+    "model_2\/expanded_conv\/project\/BatchNorm\/FusedBatchNormV3_nchw" : {
+      "k" : 16,
+      "w" : 160,
+      "n" : 1,
+      "_rank" : 4,
+      "h" : 96
+    }
+  }
+}

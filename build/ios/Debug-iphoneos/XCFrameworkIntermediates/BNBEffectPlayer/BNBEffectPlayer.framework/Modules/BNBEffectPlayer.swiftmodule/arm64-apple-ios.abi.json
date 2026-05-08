@@ -1,0 +1,24 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "TopLevel",
+    "printedName": "TopLevel",
+    "children": [
+      {
+        "kind": "TypeDecl",
+        "name": "_BNBEffectPlayer",
+        "printedName": "_BNBEffectPlayer",
+        "declKind": "Class",
+        "usr": "s:15BNBEffectPlayer01_aB0C",
+        "mangledName": "$s15BNBEffectPlayer01_aB0C",
+        "moduleName": "BNBEffectPlayer",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

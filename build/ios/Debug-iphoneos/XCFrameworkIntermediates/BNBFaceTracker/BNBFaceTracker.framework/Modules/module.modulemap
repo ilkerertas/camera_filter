@@ -1,0 +1,4 @@
+framework module BNBFaceTracker {
+  header "BNBFaceTracker-Swift.h"
+  requires objc
+}

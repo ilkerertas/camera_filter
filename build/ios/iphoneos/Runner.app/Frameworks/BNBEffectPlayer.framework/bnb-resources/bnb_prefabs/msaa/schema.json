@@ -1,0 +1,15 @@
+{
+    "type": "object",
+    "description": "Apply multisample anti-aliasing to effect. Requires enabled and configured GLTF prefab.",
+    "required": [
+        "@samples_count"
+    ],
+    "properties": {
+        "@samples_count": {
+            "type": "number",
+            "maximum": 4,
+            "minimum": 1,
+            "description": "Higher msaa strength settings result in smoother visuals, but require more processing power. Must be a power of 2 (e.g. 1, 2, 4). If strength is 1 - msaa is turned off."
+        }
+    }
+}

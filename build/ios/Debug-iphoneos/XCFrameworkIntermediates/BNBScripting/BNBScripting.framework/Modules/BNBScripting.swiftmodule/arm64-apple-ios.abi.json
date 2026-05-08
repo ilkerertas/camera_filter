@@ -1,0 +1,24 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "TopLevel",
+    "printedName": "TopLevel",
+    "children": [
+      {
+        "kind": "TypeDecl",
+        "name": "_BNBScripting",
+        "printedName": "_BNBScripting",
+        "declKind": "Class",
+        "usr": "s:12BNBScripting01_A0C",
+        "mangledName": "$s12BNBScripting01_A0C",
+        "moduleName": "BNBScripting",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

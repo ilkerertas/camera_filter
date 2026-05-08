@@ -1,0 +1,24 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "TopLevel",
+    "printedName": "TopLevel",
+    "children": [
+      {
+        "kind": "TypeDecl",
+        "name": "_BNBFaceTracker",
+        "printedName": "_BNBFaceTracker",
+        "declKind": "Class",
+        "usr": "s:14BNBFaceTracker01_aB0C",
+        "mangledName": "$s14BNBFaceTracker01_aB0C",
+        "moduleName": "BNBFaceTracker",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

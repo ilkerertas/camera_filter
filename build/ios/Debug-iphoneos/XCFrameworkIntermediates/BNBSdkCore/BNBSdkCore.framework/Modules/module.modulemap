@@ -1,0 +1,6 @@
+framework module BNBSdkCore {
+  umbrella header "BNBSdkCore.h"
+  export *
+
+  module * { export * }
+}

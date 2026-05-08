@@ -1,0 +1,44 @@
+{
+    "apply_order": 192,
+    "depends": ["gltf_base"],
+    "assets": {
+        "materials":{
+            "gltf_copy_result": {
+                "path": "/bnb_shaders/bnb/lib/copy_pixels",
+                "samplers": [ { "name": "input_color", "image": "gltf_main_color" } ],
+                "state": {
+                    "backfaces": false,
+                    "blend": "off",
+                    "colorwrite": true,
+                    "ztest": false,
+                    "zwrite": false
+                }
+            }
+        }
+    },
+    "entities": {
+        "gltf_copy_result_ent": {
+            "components": {
+                "mesh_instance": {
+                    "mesh": "fs_tri",
+                    "materials": ["gltf_copy_result"]
+                }
+            },
+            "layer": "gltf_copy_result_layer"
+        }
+    },
+    "hierarchy": {
+        "root": [
+            "gltf_copy_result_ent"
+        ]
+    },
+    "render_list": {
+        "default": [
+            {
+                "layer": "gltf_copy_result_layer",
+                "render_target": "base_rt"
+            }
+        ]
+    },
+    "script": "/bnb_prefabs/gltf/config.js"
+}

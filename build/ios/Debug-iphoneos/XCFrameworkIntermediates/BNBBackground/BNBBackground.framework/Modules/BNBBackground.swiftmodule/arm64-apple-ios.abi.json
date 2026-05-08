@@ -1,0 +1,24 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "TopLevel",
+    "printedName": "TopLevel",
+    "children": [
+      {
+        "kind": "TypeDecl",
+        "name": "_BNBBackground",
+        "printedName": "_BNBBackground",
+        "declKind": "Class",
+        "usr": "s:13BNBBackground01_A0C",
+        "mangledName": "$s13BNBBackground01_A0C",
+        "moduleName": "BNBBackground",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "hasMissingDesignatedInitializers": true
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

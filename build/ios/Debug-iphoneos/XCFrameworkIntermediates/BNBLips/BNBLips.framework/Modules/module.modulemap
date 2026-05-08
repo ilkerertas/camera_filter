@@ -1,0 +1,4 @@
+framework module BNBLips {
+  header "BNBLips-Swift.h"
+  requires objc
+}

@@ -1,0 +1,173 @@
+{
+    "apply_order": 35,
+    "assets": {
+        "attachments": {
+            "bokeh_bg_masked": {
+                "clear": [0, 0, 0, 0],
+                "load_state": "dont_care",
+                "store_state": "save",
+                "type": "color"
+            },
+            "bokeh_result": {
+                "clear": [0, 0, 0, 0],
+                "load_state": "dont_care",
+                "store_state": "save",
+                "type": "color"
+            }
+        },
+        "images": {
+            "background": {
+                "active": true,
+                "recognizer_feature_name": "background",
+                "type": "segmentation_mask"
+            }
+        },
+        "materials": {
+            "bokeh/shaders/bg_mask": {
+                "path": "/bnb_prefabs/bokeh/shaders/bg_mask",
+                "samplers": [
+                    {
+                        "image": "background",
+                        "name": "glfx_BG_MASK"
+                    },
+                    {
+                        "image": "base_main_color",
+                        "name": "glfx_BACKGROUND"
+                    }
+                ],
+                "state": {
+                    "backfaces": true,
+                    "blend": "off",
+                    "colorwrite": true,
+                    "ztest": false,
+                    "zwrite": false
+                }
+            },
+            "bokeh/shaders/bokeh_v": {
+                "path": "/bnb_prefabs/bokeh/shaders/bokeh_v",
+                "samplers": [
+                    {
+                        "image": "bokeh_bg_masked",
+                        "name": "bg_masked"
+                    }
+                ],
+                "parameters":
+                {
+                    "bokeh_samples": {
+                        "type": "vec4",
+                        "value": [16, 0, 0, 0]
+                    }
+                },
+                "state": {
+                    "backfaces": true,
+                    "blend": "off",
+                    "colorwrite": true,
+                    "ztest": false,
+                    "zwrite": false
+                }
+            },
+            "bokeh/shaders/combine": {
+                "path": "/bnb_prefabs/bokeh/shaders/combine",
+                "samplers": [
+                    {
+                        "image": "bokeh_result",
+                        "name": "bokeh"
+                    }
+                ],
+                "state": {
+                    "backfaces": true,
+                    "blend": "alpha",
+                    "colorwrite": true,
+                    "ztest": false,
+                    "zwrite": false
+                }
+            }
+        },
+        "meshes": {
+            "fs_tri": "$builtin$meshes/fs_tri"
+        }
+    },
+    "components": {
+        "bokeh_bg_mask_cmp": {
+            "materials": [
+                "bokeh/shaders/bg_mask"
+            ],
+            "mesh": "fs_tri",
+            "type": "mesh_instance"
+        },
+        "bokeh_v_cmp": {
+            "materials": [
+                "bokeh/shaders/bokeh_v"
+            ],
+            "mesh": "fs_tri",
+            "type": "mesh_instance"
+        },
+        "bokeh_combine_cmp": {
+            "materials": [
+                "bokeh/shaders/combine"
+            ],
+            "mesh": "fs_tri",
+            "type": "mesh_instance"
+        }
+    },
+    "entities": {
+        "bokeh_bg_mask_ent": {
+            "components": [
+                "bokeh_bg_mask_cmp"
+            ],
+            "layer": "bokeh_bg_mask_layer"
+        },
+        "bokeh_v_ent": {
+            "components": [
+                "bokeh_v_cmp"
+            ],
+            "layer": "bokeh_v_layer"
+        },
+        "bokeh_combine_ent": {
+            "components": [
+                "bokeh_combine_cmp"
+            ],
+            "layers": [
+                "bokeh_combine_layer"
+            ]
+        }
+    },
+    "hierarchy": {
+        "root": [
+            "bokeh_bg_mask_ent",
+            "bokeh_v_ent",
+            "bokeh_combine_ent"
+        ]
+    },
+    "render_list": {
+        "default": [
+            {
+                "layer": "bokeh_bg_mask_layer",
+                "render_target": "bokeh_bg_mask_rt"
+            },
+            {
+                "layer": "bokeh_v_layer",
+                "render_target": "bokeh_v_rt"
+            },
+            {
+                "layer": "bokeh_combine_layer",
+                "render_target": "base_rt"
+            }
+        ]
+    },
+    "render_targets": {
+        "bokeh_bg_mask_rt": {
+            "attachments": ["bokeh_bg_masked"],
+            "height": 640,
+            "scale": 1,
+            "width": 0
+        },
+        "bokeh_v_rt": {
+            "attachments": ["bokeh_result"],
+            "height": 640,
+            "scale": 1,
+            "width": 0
+        }
+    },
+    "script": "/bnb_prefabs/bokeh/index.js"
+}

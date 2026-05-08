@@ -1,0 +1,25 @@
+name: camera_filter
+description: "Instagram-like camera filters with Banuba SDK"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  banuba_sdk: ^3.1.0
+  permission_handler: ^11.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/effects/80s/
+    - assets/effects/TouchUp/

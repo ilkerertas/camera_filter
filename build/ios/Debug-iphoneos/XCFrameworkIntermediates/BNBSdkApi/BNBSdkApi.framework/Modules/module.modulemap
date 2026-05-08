@@ -1,0 +1,11 @@
+framework module BNBSdkApi {
+  umbrella header "BNBSdkApi.h"
+  export *
+
+  module * { export * }
+}
+
+module BNBSdkApi.Swift {
+  header "BNBSdkApi-Swift.h"
+  requires objc
+}

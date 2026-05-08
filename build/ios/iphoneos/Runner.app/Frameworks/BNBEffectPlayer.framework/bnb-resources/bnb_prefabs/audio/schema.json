@@ -1,0 +1,22 @@
+{
+    "type": "object",
+    "required": [
+        "filename"
+    ],
+    "properties": {
+        "filename": {
+            "type": "string",
+            "description": "Path to audio track. Tracks in '.ogg' and '.wav' format are supported."
+        },
+        "loop": {
+            "type": "boolean",
+            "description": "Loop the audio track."
+        },
+        "volume": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "description": "This audio track volume. Value from '[0, 1]'."
+        }
+    }
+}

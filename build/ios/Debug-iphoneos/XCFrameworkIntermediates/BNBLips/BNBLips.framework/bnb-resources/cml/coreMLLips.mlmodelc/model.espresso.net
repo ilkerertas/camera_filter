@@ -1,0 +1,3412 @@
+{
+  "storage" : "model.espresso.weights",
+  "analyses" : {
+
+  },
+  "properties" : {
+
+  },
+  "format_version" : 200,
+  "metadata_in_weights" : [
+
+  ],
+  "layers" : [
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/Conv1\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/Conv1\/BiasAdd",
+      "K" : 4,
+      "blob_biases" : 1,
+      "stride_x" : 2,
+      "name" : "model\/Conv1\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "input1",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 3
+    },
+    {
+      "bottom" : "model\/Conv1\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 7
+      },
+      "mode" : 4,
+      "debug_info" : "model\/Conv1_prelu\/add",
+      "top" : "model\/Conv1_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/Conv1_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/expanded_conv_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/expanded_conv_depthwise\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 9,
+      "name" : "model\/expanded_conv_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 16,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/Conv1_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 11
+    },
+    {
+      "bottom" : "model\/expanded_conv_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 15
+      },
+      "mode" : 4,
+      "debug_info" : "model\/expanded_conv_depthwise_prelu\/add",
+      "top" : "model\/expanded_conv_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/expanded_conv_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/expanded_conv_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/expanded_conv_project\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 17,
+      "name" : "model\/expanded_conv_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/expanded_conv_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 19
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_1_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_1_expand\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 21,
+      "name" : "model\/block_1_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 48,
+      "bottom" : "model\/expanded_conv_project\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 23
+    },
+    {
+      "bottom" : "model\/block_1_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 27
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_1_expand_prelu\/add",
+      "top" : "model\/block_1_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_1_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 1,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_1_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 1,
+      "pad_l" : 0,
+      "top" : "model\/block_1_depthwise\/BiasAdd",
+      "K" : 48,
+      "blob_biases" : 29,
+      "stride_x" : 2,
+      "name" : "model\/block_1_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 48,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 48,
+      "bottom" : "model\/block_1_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 31
+    },
+    {
+      "bottom" : "model\/block_1_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 35
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_1_depthwise_prelu\/add",
+      "top" : "model\/block_1_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_1_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_1_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_1_project\/BiasAdd",
+      "K" : 48,
+      "blob_biases" : 37,
+      "name" : "model\/block_1_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/block_1_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 39
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_2_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_2_expand\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 41,
+      "name" : "model\/block_2_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_1_project\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 43
+    },
+    {
+      "bottom" : "model\/block_2_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 47
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_2_expand_prelu\/add",
+      "top" : "model\/block_2_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_2_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_2_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_2_depthwise\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 49,
+      "name" : "model\/block_2_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 96,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_2_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 51
+    },
+    {
+      "bottom" : "model\/block_2_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 55
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_2_depthwise_prelu\/add",
+      "top" : "model\/block_2_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_2_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_2_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_2_project\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 57,
+      "name" : "model\/block_2_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/block_2_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 59
+    },
+    {
+      "bottom" : "model\/block_1_project\/BiasAdd,model\/block_2_project\/BiasAdd",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/block_2_add\/add",
+      "top" : "model\/block_2_add\/add",
+      "type" : "elementwise",
+      "name" : "model\/block_2_add\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_3_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_3_expand\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 61,
+      "name" : "model\/block_3_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_2_add\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 63
+    },
+    {
+      "bottom" : "model\/block_3_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 67
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_3_expand_prelu\/add",
+      "top" : "model\/block_3_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_3_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 1,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_3_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 1,
+      "pad_l" : 0,
+      "top" : "model\/block_3_depthwise\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 69,
+      "stride_x" : 2,
+      "name" : "model\/block_3_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 96,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_3_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 71
+    },
+    {
+      "bottom" : "model\/block_3_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 75
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_3_depthwise_prelu\/add",
+      "top" : "model\/block_3_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_3_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_3_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_3_project\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 77,
+      "name" : "model\/block_3_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/block_3_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 79
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_4_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_4_expand\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 81,
+      "name" : "model\/block_4_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_3_project\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 83
+    },
+    {
+      "bottom" : "model\/block_4_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 87
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_4_expand_prelu\/add",
+      "top" : "model\/block_4_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_4_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_4_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_4_depthwise\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 89,
+      "name" : "model\/block_4_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 96,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_4_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 91
+    },
+    {
+      "bottom" : "model\/block_4_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 95
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_4_depthwise_prelu\/add",
+      "top" : "model\/block_4_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_4_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_4_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_4_project\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 97,
+      "name" : "model\/block_4_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/block_4_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 99
+    },
+    {
+      "bottom" : "model\/block_3_project\/BiasAdd,model\/block_4_project\/BiasAdd",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/block_4_add\/add",
+      "top" : "model\/block_4_add\/add",
+      "type" : "elementwise",
+      "name" : "model\/block_4_add\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_5_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_5_expand\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 101,
+      "name" : "model\/block_5_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_4_add\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 103
+    },
+    {
+      "bottom" : "model\/block_5_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 107
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_5_expand_prelu\/add",
+      "top" : "model\/block_5_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_5_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_5_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_5_depthwise\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 109,
+      "name" : "model\/block_5_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 96,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_5_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 111
+    },
+    {
+      "bottom" : "model\/block_5_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 115
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_5_depthwise_prelu\/add",
+      "top" : "model\/block_5_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_5_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_5_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_5_project\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 117,
+      "name" : "model\/block_5_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/block_5_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 119
+    },
+    {
+      "bottom" : "model\/block_4_add\/add,model\/block_5_project\/BiasAdd",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/block_5_add\/add",
+      "top" : "model\/block_5_add\/add",
+      "type" : "elementwise",
+      "name" : "model\/block_5_add\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_6_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_6_expand\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 121,
+      "name" : "model\/block_6_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_5_add\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 123
+    },
+    {
+      "bottom" : "model\/block_6_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 127
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_6_expand_prelu\/add",
+      "top" : "model\/block_6_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_6_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 1,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_6_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 1,
+      "pad_l" : 0,
+      "top" : "model\/block_6_depthwise\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 129,
+      "stride_x" : 2,
+      "name" : "model\/block_6_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 96,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 96,
+      "bottom" : "model\/block_6_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 131
+    },
+    {
+      "bottom" : "model\/block_6_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 135
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_6_depthwise_prelu\/add",
+      "top" : "model\/block_6_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_6_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_6_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_6_project\/BiasAdd",
+      "K" : 96,
+      "blob_biases" : 137,
+      "name" : "model\/block_6_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/block_6_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 139
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_7_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_7_expand\/BiasAdd",
+      "K" : 32,
+      "blob_biases" : 141,
+      "name" : "model\/block_7_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 192,
+      "bottom" : "model\/block_6_project\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 143
+    },
+    {
+      "bottom" : "model\/block_7_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 147
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_7_expand_prelu\/add",
+      "top" : "model\/block_7_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_7_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_7_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_7_depthwise\/BiasAdd",
+      "K" : 192,
+      "blob_biases" : 149,
+      "name" : "model\/block_7_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 192,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 192,
+      "bottom" : "model\/block_7_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 151
+    },
+    {
+      "bottom" : "model\/block_7_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 155
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_7_depthwise_prelu\/add",
+      "top" : "model\/block_7_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_7_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_7_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_7_project\/BiasAdd",
+      "K" : 192,
+      "blob_biases" : 157,
+      "name" : "model\/block_7_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/block_7_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 159
+    },
+    {
+      "bottom" : "model\/block_6_project\/BiasAdd,model\/block_7_project\/BiasAdd",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/block_7_add\/add",
+      "top" : "model\/block_7_add\/add",
+      "type" : "elementwise",
+      "name" : "model\/block_7_add\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_8_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_8_expand\/BiasAdd",
+      "K" : 32,
+      "blob_biases" : 161,
+      "name" : "model\/block_8_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 192,
+      "bottom" : "model\/block_7_add\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 163
+    },
+    {
+      "bottom" : "model\/block_8_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 167
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_8_expand_prelu\/add",
+      "top" : "model\/block_8_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_8_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_8_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_8_depthwise\/BiasAdd",
+      "K" : 192,
+      "blob_biases" : 169,
+      "name" : "model\/block_8_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 192,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 192,
+      "bottom" : "model\/block_8_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 171
+    },
+    {
+      "bottom" : "model\/block_8_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 175
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_8_depthwise_prelu\/add",
+      "top" : "model\/block_8_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_8_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_8_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_8_project\/BiasAdd",
+      "K" : 192,
+      "blob_biases" : 177,
+      "name" : "model\/block_8_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/block_8_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 179
+    },
+    {
+      "bottom" : "model\/block_7_add\/add,model\/block_8_project\/BiasAdd",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/block_8_add\/add",
+      "top" : "model\/block_8_add\/add",
+      "type" : "elementwise",
+      "name" : "model\/block_8_add\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_9_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_9_expand\/BiasAdd",
+      "K" : 32,
+      "blob_biases" : 181,
+      "name" : "model\/block_9_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 192,
+      "bottom" : "model\/block_8_add\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 183
+    },
+    {
+      "bottom" : "model\/block_9_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 187
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_9_expand_prelu\/add",
+      "top" : "model\/block_9_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_9_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_9_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_9_depthwise\/BiasAdd",
+      "K" : 192,
+      "blob_biases" : 189,
+      "name" : "model\/block_9_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 192,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 192,
+      "bottom" : "model\/block_9_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 191
+    },
+    {
+      "bottom" : "model\/block_9_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 195
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_9_depthwise_prelu\/add",
+      "top" : "model\/block_9_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_9_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_9_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_9_project\/BiasAdd",
+      "K" : 192,
+      "blob_biases" : 197,
+      "name" : "model\/block_9_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/block_9_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 199
+    },
+    {
+      "bottom" : "model\/block_8_add\/add,model\/block_9_project\/BiasAdd",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/block_9_add\/add",
+      "top" : "model\/block_9_add\/add",
+      "type" : "elementwise",
+      "name" : "model\/block_9_add\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_10_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_10_expand\/BiasAdd",
+      "K" : 32,
+      "blob_biases" : 201,
+      "name" : "model\/block_10_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 192,
+      "bottom" : "model\/block_9_add\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 203
+    },
+    {
+      "bottom" : "model\/block_10_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 207
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_10_expand_prelu\/add",
+      "top" : "model\/block_10_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_10_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_10_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_10_depthwise\/BiasAdd",
+      "K" : 192,
+      "blob_biases" : 209,
+      "name" : "model\/block_10_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 192,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 192,
+      "bottom" : "model\/block_10_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 211
+    },
+    {
+      "bottom" : "model\/block_10_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 215
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_10_depthwise_prelu\/add",
+      "top" : "model\/block_10_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_10_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_10_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_10_project\/BiasAdd",
+      "K" : 192,
+      "blob_biases" : 217,
+      "name" : "model\/block_10_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 48,
+      "bottom" : "model\/block_10_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 219
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_11_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_11_expand\/BiasAdd",
+      "K" : 48,
+      "blob_biases" : 221,
+      "name" : "model\/block_11_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 288,
+      "bottom" : "model\/block_10_project\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 223
+    },
+    {
+      "bottom" : "model\/block_11_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 227
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_11_expand_prelu\/add",
+      "top" : "model\/block_11_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_11_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_11_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_11_depthwise\/BiasAdd",
+      "K" : 288,
+      "blob_biases" : 229,
+      "name" : "model\/block_11_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 288,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 288,
+      "bottom" : "model\/block_11_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 231
+    },
+    {
+      "bottom" : "model\/block_11_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 235
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_11_depthwise_prelu\/add",
+      "top" : "model\/block_11_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_11_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_11_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_11_project\/BiasAdd",
+      "K" : 288,
+      "blob_biases" : 237,
+      "name" : "model\/block_11_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 48,
+      "bottom" : "model\/block_11_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 239
+    },
+    {
+      "bottom" : "model\/block_10_project\/BiasAdd,model\/block_11_project\/BiasAdd",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/block_11_add\/add",
+      "top" : "model\/block_11_add\/add",
+      "type" : "elementwise",
+      "name" : "model\/block_11_add\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_12_expand\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_12_expand\/BiasAdd",
+      "K" : 48,
+      "blob_biases" : 241,
+      "name" : "model\/block_12_expand\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 288,
+      "bottom" : "model\/block_11_add\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 243
+    },
+    {
+      "bottom" : "model\/block_12_expand\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 247
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_12_expand_prelu\/add",
+      "top" : "model\/block_12_expand_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_12_expand_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_12_depthwise\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_12_depthwise\/BiasAdd",
+      "K" : 288,
+      "blob_biases" : 249,
+      "name" : "model\/block_12_depthwise\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 288,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 288,
+      "bottom" : "model\/block_12_expand_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 251
+    },
+    {
+      "bottom" : "model\/block_12_depthwise\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 255
+      },
+      "mode" : 4,
+      "debug_info" : "model\/block_12_depthwise_prelu\/add",
+      "top" : "model\/block_12_depthwise_prelu\/add",
+      "type" : "activation",
+      "name" : "model\/block_12_depthwise_prelu\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/block_12_project\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/block_12_project\/BiasAdd",
+      "K" : 288,
+      "blob_biases" : 257,
+      "name" : "model\/block_12_project\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 48,
+      "bottom" : "model\/block_12_depthwise_prelu\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 259
+    },
+    {
+      "bottom" : "model\/block_11_add\/add,model\/block_12_project\/BiasAdd",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/block_12_add\/add",
+      "top" : "model\/block_12_add\/add",
+      "type" : "elementwise",
+      "name" : "model\/block_12_add\/add",
+      "beta" : 0
+    },
+    {
+      "top" : "model\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "use_fractional_scale_factors" : false,
+      "weights" : {
+
+      },
+      "fractional_scaling_factor_y" : 1,
+      "type" : "upsample",
+      "scaling_factor_x" : 2,
+      "mode" : 1,
+      "align_corners" : 0,
+      "bottom" : "model\/block_12_add\/add",
+      "debug_info" : "model\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "fractional_scaling_factor_x" : 1,
+      "is_legacy_mode" : 0,
+      "name" : "model\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "scaling_factor_y" : 2
+    },
+    {
+      "weights" : {
+
+      },
+      "debug_info" : "model\/concatenate\/concat",
+      "top" : "model\/concatenate\/concat",
+      "type" : "concat",
+      "name" : "model\/concatenate\/concat",
+      "bottom" : "model\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear,model\/block_5_add\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 261,
+      "name" : "model\/conv2d\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/concatenate\/concat",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 263
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_12\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_12\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 265,
+      "name" : "model\/conv2d_12\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/concatenate\/concat",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 267
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 269,
+      "name" : "model\/depthwise_conv2d\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 64,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/conv2d\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 271
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_6\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_6\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 273,
+      "name" : "model\/depthwise_conv2d_6\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 64,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/conv2d_12\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 275
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 279
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation\/add",
+      "top" : "model\/activation\/add",
+      "type" : "activation",
+      "name" : "model\/activation\/add"
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_6\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 283
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_13\/add",
+      "top" : "model\/activation_13\/add",
+      "type" : "activation",
+      "name" : "model\/activation_13\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_1\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_1\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 285,
+      "name" : "model\/conv2d_1\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/activation\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 287
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_13\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_13\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 289,
+      "name" : "model\/conv2d_13\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/activation_13\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 291
+    },
+    {
+      "bottom" : "model\/conv2d_1\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 295
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_1\/add",
+      "top" : "model\/activation_1\/add",
+      "type" : "activation",
+      "name" : "model\/activation_1\/add"
+    },
+    {
+      "bottom" : "model\/conv2d_13\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 299
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_14\/add",
+      "top" : "model\/activation_14\/add",
+      "type" : "activation",
+      "name" : "model\/activation_14\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_1\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_1\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 301,
+      "name" : "model\/depthwise_conv2d_1\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 64,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/activation_1\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 303
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_7\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_7\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 305,
+      "name" : "model\/depthwise_conv2d_7\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 64,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/activation_14\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 307
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_1\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 311
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_2\/add",
+      "top" : "model\/activation_2\/add",
+      "type" : "activation",
+      "name" : "model\/activation_2\/add"
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_7\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 315
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_15\/add",
+      "top" : "model\/activation_15\/add",
+      "type" : "activation",
+      "name" : "model\/activation_15\/add"
+    },
+    {
+      "bottom" : "model\/conv2d\/BiasAdd,model\/activation_2\/add",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add\/add",
+      "top" : "model\/add\/add",
+      "type" : "elementwise",
+      "name" : "model\/add\/add",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/conv2d_12\/BiasAdd,model\/activation_15\/add",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_5\/add",
+      "top" : "model\/add_5\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_5\/add",
+      "beta" : 0
+    },
+    {
+      "top" : "model\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "use_fractional_scale_factors" : false,
+      "weights" : {
+
+      },
+      "fractional_scaling_factor_y" : 1,
+      "type" : "upsample",
+      "scaling_factor_x" : 2,
+      "mode" : 1,
+      "align_corners" : 0,
+      "bottom" : "model\/add\/add",
+      "debug_info" : "model\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "fractional_scaling_factor_x" : 1,
+      "is_legacy_mode" : 0,
+      "name" : "model\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "scaling_factor_y" : 2
+    },
+    {
+      "top" : "model\/resizing_4\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "use_fractional_scale_factors" : false,
+      "weights" : {
+
+      },
+      "fractional_scaling_factor_y" : 1,
+      "type" : "upsample",
+      "scaling_factor_x" : 2,
+      "mode" : 1,
+      "align_corners" : 0,
+      "bottom" : "model\/add_5\/add",
+      "debug_info" : "model\/resizing_4\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "fractional_scaling_factor_x" : 1,
+      "is_legacy_mode" : 0,
+      "name" : "model\/resizing_4\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "scaling_factor_y" : 2
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_2\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_2\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 317,
+      "name" : "model\/conv2d_2\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 319
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_14\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_14\/BiasAdd",
+      "K" : 64,
+      "blob_biases" : 321,
+      "name" : "model\/conv2d_14\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/resizing_4\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 323
+    },
+    {
+      "weights" : {
+
+      },
+      "debug_info" : "model\/concatenate_1\/concat",
+      "top" : "model\/concatenate_1\/concat",
+      "type" : "concat",
+      "name" : "model\/concatenate_1\/concat",
+      "bottom" : "model\/conv2d_2\/BiasAdd,model\/block_2_add\/add"
+    },
+    {
+      "weights" : {
+
+      },
+      "debug_info" : "model\/concatenate_4\/concat",
+      "top" : "model\/concatenate_4\/concat",
+      "type" : "concat",
+      "name" : "model\/concatenate_4\/concat",
+      "bottom" : "model\/conv2d_14\/BiasAdd,model\/block_2_add\/add"
+    },
+    {
+      "pad_r" : 0,
+      "debug_info" : "model\/tf.math.reduce_mean\/Mean",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "size_x" : 24,
+      "is_global" : 1,
+      "top" : "model\/tf.math.reduce_mean\/Mean",
+      "top_shape_style" : 0,
+      "stride_x" : 1,
+      "avg_or_max" : 0,
+      "average_count_exclude_padding" : 1,
+      "type" : "pool",
+      "name" : "model\/tf.math.reduce_mean\/Mean",
+      "pad_t" : 0,
+      "stride_y" : 1,
+      "bottom" : "model\/concatenate_1\/concat",
+      "weights" : {
+
+      },
+      "pad_mode" : 2,
+      "size_y" : 24,
+      "pad_value" : 0
+    },
+    {
+      "pad_r" : 0,
+      "debug_info" : "model\/tf.math.reduce_mean_2\/Mean",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "size_x" : 24,
+      "is_global" : 1,
+      "top" : "model\/tf.math.reduce_mean_2\/Mean",
+      "top_shape_style" : 0,
+      "stride_x" : 1,
+      "avg_or_max" : 0,
+      "average_count_exclude_padding" : 1,
+      "type" : "pool",
+      "name" : "model\/tf.math.reduce_mean_2\/Mean",
+      "pad_t" : 0,
+      "stride_y" : 1,
+      "bottom" : "model\/concatenate_4\/concat",
+      "weights" : {
+
+      },
+      "pad_mode" : 2,
+      "size_y" : 24,
+      "pad_value" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_3\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_3\/BiasAdd",
+      "K" : 32,
+      "blob_biases" : 325,
+      "name" : "model\/conv2d_3\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/tf.math.reduce_mean\/Mean",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 327
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_15\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_15\/BiasAdd",
+      "K" : 32,
+      "blob_biases" : 329,
+      "name" : "model\/conv2d_15\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/tf.math.reduce_mean_2\/Mean",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 331
+    },
+    {
+      "bottom" : "model\/conv2d_3\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 335
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_3\/add",
+      "top" : "model\/activation_3\/add",
+      "type" : "activation",
+      "name" : "model\/activation_3\/add"
+    },
+    {
+      "bottom" : "model\/conv2d_15\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 339
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_16\/add",
+      "top" : "model\/activation_16\/add",
+      "type" : "activation",
+      "name" : "model\/activation_16\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_4\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_4\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 341,
+      "name" : "model\/conv2d_4\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/activation_3\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 343
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_16\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_16\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 345,
+      "name" : "model\/conv2d_16\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/activation_16\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 347
+    },
+    {
+      "bottom" : "model\/conv2d_4\/BiasAdd",
+      "weights" : {
+
+      },
+      "mode" : 3,
+      "debug_info" : "model\/activation_4\/Sigmoid",
+      "top" : "model\/activation_4\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_4\/Sigmoid"
+    },
+    {
+      "bottom" : "model\/conv2d_16\/BiasAdd",
+      "weights" : {
+
+      },
+      "mode" : 3,
+      "debug_info" : "model\/activation_17\/Sigmoid",
+      "top" : "model\/activation_17\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_17\/Sigmoid"
+    },
+    {
+      "bottom" : "model\/block_2_add\/add,model\/activation_4\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/multiply\/mul",
+      "top" : "model\/multiply\/mul",
+      "type" : "elementwise",
+      "name" : "model\/multiply\/mul",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/block_2_add\/add,model\/activation_17\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/multiply_2\/mul",
+      "top" : "model\/multiply_2\/mul",
+      "type" : "elementwise",
+      "name" : "model\/multiply_2\/mul",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/conv2d_2\/BiasAdd,model\/multiply\/mul",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_1\/add",
+      "top" : "model\/add_1\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_1\/add",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/conv2d_14\/BiasAdd,model\/multiply_2\/mul",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_6\/add",
+      "top" : "model\/add_6\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_6\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_5\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_5\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 349,
+      "name" : "model\/conv2d_5\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/add_1\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 351
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_17\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_17\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 353,
+      "name" : "model\/conv2d_17\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/add_6\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 355
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_2\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_2\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 357,
+      "name" : "model\/depthwise_conv2d_2\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 16,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/conv2d_5\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 359
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_8\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_8\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 361,
+      "name" : "model\/depthwise_conv2d_8\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 16,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/conv2d_17\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 363
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_2\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 367
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_5\/add",
+      "top" : "model\/activation_5\/add",
+      "type" : "activation",
+      "name" : "model\/activation_5\/add"
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_8\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 371
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_18\/add",
+      "top" : "model\/activation_18\/add",
+      "type" : "activation",
+      "name" : "model\/activation_18\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_6\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_6\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 373,
+      "name" : "model\/conv2d_6\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/activation_5\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 375
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_18\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_18\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 377,
+      "name" : "model\/conv2d_18\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/activation_18\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 379
+    },
+    {
+      "bottom" : "model\/conv2d_6\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 383
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_6\/add",
+      "top" : "model\/activation_6\/add",
+      "type" : "activation",
+      "name" : "model\/activation_6\/add"
+    },
+    {
+      "bottom" : "model\/conv2d_18\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 387
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_19\/add",
+      "top" : "model\/activation_19\/add",
+      "type" : "activation",
+      "name" : "model\/activation_19\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_3\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_3\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 389,
+      "name" : "model\/depthwise_conv2d_3\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 16,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/activation_6\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 391
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_9\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_9\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 393,
+      "name" : "model\/depthwise_conv2d_9\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 16,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/activation_19\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 395
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_3\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 399
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_7\/add",
+      "top" : "model\/activation_7\/add",
+      "type" : "activation",
+      "name" : "model\/activation_7\/add"
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_9\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 403
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_20\/add",
+      "top" : "model\/activation_20\/add",
+      "type" : "activation",
+      "name" : "model\/activation_20\/add"
+    },
+    {
+      "bottom" : "model\/conv2d_5\/BiasAdd,model\/activation_7\/add",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_2\/add",
+      "top" : "model\/add_2\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_2\/add",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/conv2d_17\/BiasAdd,model\/activation_20\/add",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_7\/add",
+      "top" : "model\/add_7\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_7\/add",
+      "beta" : 0
+    },
+    {
+      "top" : "model\/resizing_2\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "use_fractional_scale_factors" : false,
+      "weights" : {
+
+      },
+      "fractional_scaling_factor_y" : 1,
+      "type" : "upsample",
+      "scaling_factor_x" : 2,
+      "mode" : 1,
+      "align_corners" : 0,
+      "bottom" : "model\/add_2\/add",
+      "debug_info" : "model\/resizing_2\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "fractional_scaling_factor_x" : 1,
+      "is_legacy_mode" : 0,
+      "name" : "model\/resizing_2\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "scaling_factor_y" : 2
+    },
+    {
+      "top" : "model\/resizing_5\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "use_fractional_scale_factors" : false,
+      "weights" : {
+
+      },
+      "fractional_scaling_factor_y" : 1,
+      "type" : "upsample",
+      "scaling_factor_x" : 2,
+      "mode" : 1,
+      "align_corners" : 0,
+      "bottom" : "model\/add_7\/add",
+      "debug_info" : "model\/resizing_5\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "fractional_scaling_factor_x" : 1,
+      "is_legacy_mode" : 0,
+      "name" : "model\/resizing_5\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "scaling_factor_y" : 2
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_7\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_7\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 405,
+      "name" : "model\/conv2d_7\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/resizing_2\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 407
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_19\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_19\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 409,
+      "name" : "model\/conv2d_19\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/resizing_5\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 411
+    },
+    {
+      "weights" : {
+
+      },
+      "debug_info" : "model\/concatenate_2\/concat",
+      "top" : "model\/concatenate_2\/concat",
+      "type" : "concat",
+      "name" : "model\/concatenate_2\/concat",
+      "bottom" : "model\/conv2d_7\/BiasAdd,model\/expanded_conv_project\/BiasAdd"
+    },
+    {
+      "weights" : {
+
+      },
+      "debug_info" : "model\/concatenate_5\/concat",
+      "top" : "model\/concatenate_5\/concat",
+      "type" : "concat",
+      "name" : "model\/concatenate_5\/concat",
+      "bottom" : "model\/conv2d_19\/BiasAdd,model\/expanded_conv_project\/BiasAdd"
+    },
+    {
+      "pad_r" : 0,
+      "debug_info" : "model\/tf.math.reduce_mean_1\/Mean",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "size_x" : 48,
+      "is_global" : 1,
+      "top" : "model\/tf.math.reduce_mean_1\/Mean",
+      "top_shape_style" : 0,
+      "stride_x" : 1,
+      "avg_or_max" : 0,
+      "average_count_exclude_padding" : 1,
+      "type" : "pool",
+      "name" : "model\/tf.math.reduce_mean_1\/Mean",
+      "pad_t" : 0,
+      "stride_y" : 1,
+      "bottom" : "model\/concatenate_2\/concat",
+      "weights" : {
+
+      },
+      "pad_mode" : 2,
+      "size_y" : 48,
+      "pad_value" : 0
+    },
+    {
+      "pad_r" : 0,
+      "debug_info" : "model\/tf.math.reduce_mean_3\/Mean",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "size_x" : 48,
+      "is_global" : 1,
+      "top" : "model\/tf.math.reduce_mean_3\/Mean",
+      "top_shape_style" : 0,
+      "stride_x" : 1,
+      "avg_or_max" : 0,
+      "average_count_exclude_padding" : 1,
+      "type" : "pool",
+      "name" : "model\/tf.math.reduce_mean_3\/Mean",
+      "pad_t" : 0,
+      "stride_y" : 1,
+      "bottom" : "model\/concatenate_5\/concat",
+      "weights" : {
+
+      },
+      "pad_mode" : 2,
+      "size_y" : 48,
+      "pad_value" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_8\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_8\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 413,
+      "name" : "model\/conv2d_8\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/tf.math.reduce_mean_1\/Mean",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 415
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_20\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_20\/BiasAdd",
+      "K" : 16,
+      "blob_biases" : 417,
+      "name" : "model\/conv2d_20\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/tf.math.reduce_mean_3\/Mean",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 419
+    },
+    {
+      "bottom" : "model\/conv2d_8\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 423
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_8\/add",
+      "top" : "model\/activation_8\/add",
+      "type" : "activation",
+      "name" : "model\/activation_8\/add"
+    },
+    {
+      "bottom" : "model\/conv2d_20\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 427
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_21\/add",
+      "top" : "model\/activation_21\/add",
+      "type" : "activation",
+      "name" : "model\/activation_21\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_9\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_9\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 429,
+      "name" : "model\/conv2d_9\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/activation_8\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 431
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_21\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_21\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 433,
+      "name" : "model\/conv2d_21\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/activation_21\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 435
+    },
+    {
+      "bottom" : "model\/conv2d_9\/BiasAdd",
+      "weights" : {
+
+      },
+      "mode" : 3,
+      "debug_info" : "model\/activation_9\/Sigmoid",
+      "top" : "model\/activation_9\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_9\/Sigmoid"
+    },
+    {
+      "bottom" : "model\/conv2d_21\/BiasAdd",
+      "weights" : {
+
+      },
+      "mode" : 3,
+      "debug_info" : "model\/activation_22\/Sigmoid",
+      "top" : "model\/activation_22\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_22\/Sigmoid"
+    },
+    {
+      "bottom" : "model\/expanded_conv_project\/BiasAdd,model\/activation_9\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/multiply_1\/mul",
+      "top" : "model\/multiply_1\/mul",
+      "type" : "elementwise",
+      "name" : "model\/multiply_1\/mul",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/expanded_conv_project\/BiasAdd,model\/activation_22\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/multiply_3\/mul",
+      "top" : "model\/multiply_3\/mul",
+      "type" : "elementwise",
+      "name" : "model\/multiply_3\/mul",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/conv2d_7\/BiasAdd,model\/multiply_1\/mul",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_3\/add",
+      "top" : "model\/add_3\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_3\/add",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/conv2d_19\/BiasAdd,model\/multiply_3\/mul",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_8\/add",
+      "top" : "model\/add_8\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_8\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_10\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_10\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 437,
+      "name" : "model\/conv2d_10\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/add_3\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 439
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_22\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_22\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 441,
+      "name" : "model\/conv2d_22\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/add_8\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 443
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_4\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_4\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 445,
+      "name" : "model\/depthwise_conv2d_4\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 8,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/conv2d_10\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 447
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_10\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_10\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 449,
+      "name" : "model\/depthwise_conv2d_10\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 8,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/conv2d_22\/BiasAdd",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 451
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_4\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 455
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_10\/add",
+      "top" : "model\/activation_10\/add",
+      "type" : "activation",
+      "name" : "model\/activation_10\/add"
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_10\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 459
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_23\/add",
+      "top" : "model\/activation_23\/add",
+      "type" : "activation",
+      "name" : "model\/activation_23\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_11\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_11\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 461,
+      "name" : "model\/conv2d_11\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/activation_10\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 463
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/conv2d_23\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/conv2d_23\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 465,
+      "name" : "model\/conv2d_23\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/activation_23\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 467
+    },
+    {
+      "bottom" : "model\/conv2d_11\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 471
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_11\/add",
+      "top" : "model\/activation_11\/add",
+      "type" : "activation",
+      "name" : "model\/activation_11\/add"
+    },
+    {
+      "bottom" : "model\/conv2d_23\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 475
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_24\/add",
+      "top" : "model\/activation_24\/add",
+      "type" : "activation",
+      "name" : "model\/activation_24\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_5\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_5\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 477,
+      "name" : "model\/depthwise_conv2d_5\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 8,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/activation_11\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 479
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_11\/BiasAdd",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_11\/BiasAdd",
+      "K" : 8,
+      "blob_biases" : 481,
+      "name" : "model\/depthwise_conv2d_11\/BiasAdd",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 8,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/activation_24\/add",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 483
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_5\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 487
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_12\/add",
+      "top" : "model\/activation_12\/add",
+      "type" : "activation",
+      "name" : "model\/activation_12\/add"
+    },
+    {
+      "bottom" : "model\/depthwise_conv2d_11\/BiasAdd",
+      "weights" : {
+        "params_prelu" : 491
+      },
+      "mode" : 4,
+      "debug_info" : "model\/activation_25\/add",
+      "top" : "model\/activation_25\/add",
+      "type" : "activation",
+      "name" : "model\/activation_25\/add"
+    },
+    {
+      "bottom" : "model\/conv2d_10\/BiasAdd,model\/activation_12\/add",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_4\/add",
+      "top" : "model\/add_4\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_4\/add",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/conv2d_22\/BiasAdd,model\/activation_25\/add",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_9\/add",
+      "top" : "model\/add_9\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_9\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "conv_transpose_0",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "conv_transpose_0",
+      "K" : 8,
+      "blob_biases" : 493,
+      "stride_x" : 2,
+      "name" : "conv_transpose_0",
+      "deconv_out_height" : 96,
+      "has_batch_norm" : 0,
+      "type" : "deconvolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 1,
+      "bottom" : "model\/add_4\/add",
+      "weights" : {
+
+      },
+      "Nx" : 4,
+      "pad_mode" : 1,
+      "deconv_out_width" : 96,
+      "pad_value" : 0,
+      "Ny" : 4,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 495
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "conv_transpose_1",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "conv_transpose_1",
+      "K" : 8,
+      "blob_biases" : 497,
+      "stride_x" : 2,
+      "name" : "conv_transpose_1",
+      "deconv_out_height" : 96,
+      "has_batch_norm" : 0,
+      "type" : "deconvolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 1,
+      "bottom" : "model\/add_9\/add",
+      "weights" : {
+
+      },
+      "Nx" : 4,
+      "pad_mode" : 1,
+      "deconv_out_width" : 96,
+      "pad_value" : 0,
+      "Ny" : 4,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 499
+    },
+    {
+      "bottom" : "conv_transpose_0",
+      "weights" : {
+
+      },
+      "mode" : 3,
+      "debug_info" : "model\/output_lips\/Sigmoid",
+      "top" : "output1",
+      "type" : "activation",
+      "name" : "model\/output_lips\/Sigmoid",
+      "attributes" : {
+        "is_output" : 1
+      }
+    },
+    {
+      "bottom" : "conv_transpose_1",
+      "weights" : {
+
+      },
+      "mode" : 3,
+      "debug_info" : "model\/output_teeth\/Sigmoid",
+      "top" : "output2",
+      "type" : "activation",
+      "name" : "model\/output_teeth\/Sigmoid",
+      "attributes" : {
+        "is_output" : 1
+      }
+    }
+  ]
+}

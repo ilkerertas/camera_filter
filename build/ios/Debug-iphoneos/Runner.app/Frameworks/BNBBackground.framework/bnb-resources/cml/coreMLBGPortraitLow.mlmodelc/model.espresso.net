@@ -1,0 +1,2178 @@
+{
+  "storage" : "model.espresso.weights",
+  "analyses" : {
+
+  },
+  "properties" : {
+
+  },
+  "format_version" : 200,
+  "metadata_in_weights" : [
+
+  ],
+  "layers" : [
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/depthwise_conv2d_5\/depthwisex",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/depthwise_conv2d_5\/depthwisex",
+      "K" : 1,
+      "stride_x" : 8,
+      "name" : "model\/depthwise_conv2d_5\/depthwisex",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "stride_y" : 8,
+      "has_biases" : 0,
+      "C" : 1,
+      "bottom" : "input2",
+      "weights" : {
+
+      },
+      "Nx" : 8,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 8,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 1
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stem_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stem_bn\/FusedBatchNormV3_nchw",
+      "K" : 3,
+      "blob_biases" : 3,
+      "stride_x" : 2,
+      "name" : "model\/stem_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "input1",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 5
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_2\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_2\/FusedBatchNormV3_nchw",
+      "K" : 1,
+      "blob_biases" : 7,
+      "name" : "model\/batch_normalization_2\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/depthwise_conv2d_5\/depthwisex",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 9
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stem_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stem_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stem_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stem_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stem_bn\/FusedBatchNormV3_nchw,model\/stem_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stem_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stem_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stem_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_2\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_2\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_2\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_2\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack1_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack1_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 8,
+      "blob_biases" : 11,
+      "name" : "model\/stack1_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 8,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/stem_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 13
+    },
+    {
+      "bottom" : "model\/batch_normalization_2\/FusedBatchNormV3_nchw,model\/activation_2\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_2\/hard_swish\/mul",
+      "top" : "model\/activation_2\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_2\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack1_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack1_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack1_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack1_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack1_block1_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack1_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack1_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack1_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack1_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack1_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack1_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 8,
+      "blob_biases" : 15,
+      "name" : "model\/stack1_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/stack1_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 17
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack1_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack1_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack1_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack1_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack1_block1_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack1_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack1_block1_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack1_block1_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack1_block1_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack2_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack2_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 16,
+      "blob_biases" : 19,
+      "stride_x" : 2,
+      "name" : "model\/stack2_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 16,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/stack1_block1_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 21
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack2_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack2_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack2_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack2_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack2_block1_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack2_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack2_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack2_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack2_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack2_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack2_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 16,
+      "blob_biases" : 23,
+      "name" : "model\/stack2_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/stack2_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 25
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack2_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack2_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack2_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack2_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack2_block1_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack2_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack2_block1_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack2_block1_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack2_block1_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack2_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack2_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 32,
+      "blob_biases" : 27,
+      "name" : "model\/stack2_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 32,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/stack2_block1_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 29
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack2_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack2_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack2_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack2_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack2_block2_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack2_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack2_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack2_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack2_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack2_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack2_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 32,
+      "blob_biases" : 31,
+      "name" : "model\/stack2_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/stack2_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 33
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack2_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack2_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack2_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack2_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack2_block2_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack2_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack2_block2_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack2_block2_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack2_block2_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack3_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack3_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 32,
+      "blob_biases" : 35,
+      "stride_x" : 2,
+      "name" : "model\/stack3_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 32,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/stack2_block2_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 37
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack3_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack3_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack3_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack3_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack3_block1_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack3_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack3_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack3_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack3_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack3_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack3_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 32,
+      "blob_biases" : 39,
+      "name" : "model\/stack3_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/stack3_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 41
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack3_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack3_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack3_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack3_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack3_block1_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack3_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack3_block1_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack3_block1_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack3_block1_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack3_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack3_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 64,
+      "blob_biases" : 43,
+      "name" : "model\/stack3_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 64,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/stack3_block1_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 45
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack3_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack3_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack3_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack3_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack3_block2_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack3_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack3_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack3_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack3_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack3_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack3_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 64,
+      "blob_biases" : 47,
+      "name" : "model\/stack3_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/stack3_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 49
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack3_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack3_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack3_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack3_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack3_block2_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack3_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack3_block2_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack3_block2_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack3_block2_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack4_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack4_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 64,
+      "blob_biases" : 51,
+      "stride_x" : 2,
+      "name" : "model\/stack4_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 64,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 64,
+      "bottom" : "model\/stack3_block2_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 53
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack4_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack4_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack4_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack4_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack4_block1_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack4_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack4_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack4_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack4_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack4_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack4_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 64,
+      "blob_biases" : 55,
+      "name" : "model\/stack4_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack4_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 57
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack4_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack4_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack4_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack4_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack4_block1_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack4_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack4_block1_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack4_block1_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack4_block1_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack5_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack5_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 59,
+      "name" : "model\/stack5_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 128,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack4_block1_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 5,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 5,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 61
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack5_block1_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack5_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack5_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack5_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack5_block1_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack5_block1_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack5_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack5_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack5_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack5_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack5_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 63,
+      "name" : "model\/stack5_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack5_block1_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 65
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack5_block1_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack5_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack5_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack5_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack5_block1_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack5_block1_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack5_block1_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack5_block1_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack5_block1_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack5_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack5_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 67,
+      "name" : "model\/stack5_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 128,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack5_block1_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 5,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 5,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 69
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack5_block2_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack5_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack5_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack5_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack5_block2_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack5_block2_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack5_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack5_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack5_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack5_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack5_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 71,
+      "name" : "model\/stack5_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack5_block2_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 73
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack5_block2_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack5_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack5_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack5_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack5_block2_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack5_block2_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack5_block2_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack5_block2_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack5_block2_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_1\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_1\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 75,
+      "name" : "model\/batch_normalization_1\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/stack5_block2_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 77
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack5_block3_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack5_block3_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 79,
+      "name" : "model\/stack5_block3_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 128,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack5_block2_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 5,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 5,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 81
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack5_block3_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack5_block3_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack5_block3_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack5_block3_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_1\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_1\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_1\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_1\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack5_block3_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack5_block3_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack5_block3_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack5_block3_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack5_block3_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "bottom" : "model\/batch_normalization_1\/FusedBatchNormV3_nchw,model\/activation_1\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_1\/hard_swish\/mul",
+      "top" : "model\/activation_1\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_1\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack5_block3_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack5_block3_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 83,
+      "name" : "model\/stack5_block3_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack5_block3_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 85
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack5_block3_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack5_block3_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack5_block3_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack5_block3_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack5_block3_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack5_block3_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack5_block3_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack5_block3_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack5_block3_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack5_block4_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack5_block4_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 87,
+      "name" : "model\/stack5_block4_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 128,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack5_block3_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 5,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 5,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 89
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack5_block4_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack5_block4_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack5_block4_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack5_block4_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack5_block4_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack5_block4_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack5_block4_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack5_block4_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack5_block4_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack5_block4_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack5_block4_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 91,
+      "name" : "model\/stack5_block4_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack5_block4_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 93
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack5_block4_MB_pw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack5_block4_output_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack5_block4_output_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack5_block4_output_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack5_block4_MB_pw_bn\/FusedBatchNormV3_nchw,model\/stack5_block4_output_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack5_block4_output_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack5_block4_output_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack5_block4_output_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/stack5_block5_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/stack5_block5_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 95,
+      "name" : "model\/stack5_block5_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 128,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 128,
+      "bottom" : "model\/stack5_block4_output_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 5,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 5,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 97
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/stack5_block5_MB_dw_bn\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/stack5_block5_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "top" : "model\/stack5_block5_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/stack5_block5_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/stack5_block5_MB_dw_bn\/FusedBatchNormV3_nchw,model\/stack5_block5_MB_dw_hard_swish\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/stack5_block5_MB_dw_hard_swish\/hard_swish\/mul",
+      "top" : "model\/stack5_block5_MB_dw_hard_swish\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/stack5_block5_MB_dw_hard_swish\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization\/FusedBatchNormV3_nchw",
+      "K" : 128,
+      "blob_biases" : 99,
+      "name" : "model\/batch_normalization\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/stack5_block5_MB_dw_hard_swish\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 101
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation\/hard_swish\/Sigmoid",
+      "top" : "model\/activation\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization\/FusedBatchNormV3_nchw,model\/activation\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation\/hard_swish\/mul",
+      "top" : "model\/activation\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "weights" : {
+
+      },
+      "debug_info" : "model\/concatenate\/concat",
+      "top" : "model\/concatenate\/concat",
+      "type" : "concat",
+      "name" : "model\/concatenate\/concat",
+      "bottom" : "model\/activation_1\/hard_swish\/mul,model\/activation\/hard_swish\/mul"
+    },
+    {
+      "top" : "model\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "use_fractional_scale_factors" : false,
+      "weights" : {
+
+      },
+      "fractional_scaling_factor_y" : 1,
+      "type" : "upsample",
+      "scaling_factor_x" : 2,
+      "mode" : 1,
+      "align_corners" : 0,
+      "bottom" : "model\/concatenate\/concat",
+      "debug_info" : "model\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "fractional_scaling_factor_x" : 1,
+      "is_legacy_mode" : 0,
+      "name" : "model\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "scaling_factor_y" : 2
+    },
+    {
+      "bottom" : "model\/resizing\/resize\/ResizeBilinear_channel_first_upsample_bilinear,model\/stack3_block2_output_hard_swish\/hard_swish\/mul",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add\/add",
+      "top" : "model\/add\/add",
+      "type" : "elementwise",
+      "name" : "model\/add\/add",
+      "beta" : 0
+    },
+    {
+      "weights" : {
+
+      },
+      "debug_info" : "model\/concatenate_1\/concat",
+      "top" : "model\/concatenate_1\/concat",
+      "type" : "concat",
+      "name" : "model\/concatenate_1\/concat",
+      "bottom" : "model\/activation_2\/hard_swish\/mul,model\/add\/add"
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_3\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_3\/FusedBatchNormV3_nchw",
+      "K" : 72,
+      "blob_biases" : 103,
+      "name" : "model\/batch_normalization_3\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/concatenate_1\/concat",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 105
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_3\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_3\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_3\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_3\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_3\/FusedBatchNormV3_nchw,model\/activation_3\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_3\/hard_swish\/mul",
+      "top" : "model\/activation_3\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_3\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_4\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_4\/FusedBatchNormV3_nchw",
+      "K" : 32,
+      "blob_biases" : 107,
+      "name" : "model\/batch_normalization_4\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 32,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/activation_3\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 109
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_4\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_4\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_4\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_4\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_4\/FusedBatchNormV3_nchw,model\/activation_4\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_4\/hard_swish\/mul",
+      "top" : "model\/activation_4\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_4\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_5\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_5\/FusedBatchNormV3_nchw",
+      "K" : 32,
+      "blob_biases" : 111,
+      "name" : "model\/batch_normalization_5\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/activation_4\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 113
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_5\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_5\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_5\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_5\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_5\/FusedBatchNormV3_nchw,model\/activation_5\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_5\/hard_swish\/mul",
+      "top" : "model\/activation_5\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_5\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_6\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_6\/FusedBatchNormV3_nchw",
+      "K" : 32,
+      "blob_biases" : 115,
+      "name" : "model\/batch_normalization_6\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 32,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 32,
+      "bottom" : "model\/activation_5\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 117
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_6\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_6\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_6\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_6\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_6\/FusedBatchNormV3_nchw,model\/activation_6\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_6\/hard_swish\/mul",
+      "top" : "model\/activation_6\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_6\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "top" : "model\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "use_fractional_scale_factors" : false,
+      "weights" : {
+
+      },
+      "fractional_scaling_factor_y" : 1,
+      "type" : "upsample",
+      "scaling_factor_x" : 2,
+      "mode" : 1,
+      "align_corners" : 0,
+      "bottom" : "model\/activation_6\/hard_swish\/mul",
+      "debug_info" : "model\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "fractional_scaling_factor_x" : 1,
+      "is_legacy_mode" : 0,
+      "name" : "model\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "scaling_factor_y" : 2
+    },
+    {
+      "bottom" : "model\/resizing_1\/resize\/ResizeBilinear_channel_first_upsample_bilinear,model\/stack2_block2_output_hard_swish\/hard_swish\/mul",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_1\/add",
+      "nd_mode" : true,
+      "top" : "model\/add_1\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_1\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_7\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_7\/FusedBatchNormV3_nchw",
+      "K" : 32,
+      "blob_biases" : 119,
+      "name" : "model\/batch_normalization_7\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/add_1\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 121
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_7\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_7\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_7\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_7\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_7\/FusedBatchNormV3_nchw,model\/activation_7\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_7\/hard_swish\/mul",
+      "top" : "model\/activation_7\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_7\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_8\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_8\/FusedBatchNormV3_nchw",
+      "K" : 16,
+      "blob_biases" : 123,
+      "name" : "model\/batch_normalization_8\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 16,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/activation_7\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 125
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_8\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_8\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_8\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_8\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_8\/FusedBatchNormV3_nchw,model\/activation_8\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_8\/hard_swish\/mul",
+      "top" : "model\/activation_8\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_8\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_9\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_9\/FusedBatchNormV3_nchw",
+      "K" : 16,
+      "blob_biases" : 127,
+      "name" : "model\/batch_normalization_9\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/activation_8\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 129
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_9\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_9\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_9\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_9\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_9\/FusedBatchNormV3_nchw,model\/activation_9\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_9\/hard_swish\/mul",
+      "top" : "model\/activation_9\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_9\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_10\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_10\/FusedBatchNormV3_nchw",
+      "K" : 16,
+      "blob_biases" : 131,
+      "name" : "model\/batch_normalization_10\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 16,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 16,
+      "bottom" : "model\/activation_9\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 133
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_10\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_10\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_10\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_10\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_10\/FusedBatchNormV3_nchw,model\/activation_10\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_10\/hard_swish\/mul",
+      "top" : "model\/activation_10\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_10\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "top" : "model\/resizing_2\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "use_fractional_scale_factors" : false,
+      "weights" : {
+
+      },
+      "fractional_scaling_factor_y" : 1,
+      "type" : "upsample",
+      "scaling_factor_x" : 2,
+      "mode" : 1,
+      "align_corners" : 0,
+      "bottom" : "model\/activation_10\/hard_swish\/mul",
+      "debug_info" : "model\/resizing_2\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "fractional_scaling_factor_x" : 1,
+      "is_legacy_mode" : 0,
+      "name" : "model\/resizing_2\/resize\/ResizeBilinear_channel_first_upsample_bilinear",
+      "scaling_factor_y" : 2
+    },
+    {
+      "bottom" : "model\/resizing_2\/resize\/ResizeBilinear_channel_first_upsample_bilinear,model\/stack1_block1_output_hard_swish\/hard_swish\/mul",
+      "alpha" : 1,
+      "operation" : 0,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/add_2\/add",
+      "nd_mode" : true,
+      "top" : "model\/add_2\/add",
+      "type" : "elementwise",
+      "name" : "model\/add_2\/add",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_11\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_11\/FusedBatchNormV3_nchw",
+      "K" : 16,
+      "blob_biases" : 135,
+      "name" : "model\/batch_normalization_11\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/add_2\/add",
+      "weights" : {
+
+      },
+      "Nx" : 1,
+      "pad_mode" : 0,
+      "pad_value" : 0,
+      "Ny" : 1,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 137
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_11\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_11\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_11\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_11\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_11\/FusedBatchNormV3_nchw,model\/activation_11\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_11\/hard_swish\/mul",
+      "top" : "model\/activation_11\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_11\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "model\/batch_normalization_12\/FusedBatchNormV3_nchw",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "model\/batch_normalization_12\/FusedBatchNormV3_nchw",
+      "K" : 8,
+      "blob_biases" : 139,
+      "name" : "model\/batch_normalization_12\/FusedBatchNormV3_nchw",
+      "has_batch_norm" : 0,
+      "type" : "convolution",
+      "n_groups" : 8,
+      "pad_t" : 0,
+      "has_biases" : 1,
+      "C" : 8,
+      "bottom" : "model\/activation_11\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 3,
+      "pad_mode" : 1,
+      "pad_value" : 0,
+      "Ny" : 3,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 141
+    },
+    {
+      "alpha" : 0.1666666716337204,
+      "bottom" : "model\/batch_normalization_12\/FusedBatchNormV3_nchw",
+      "weights" : {
+
+      },
+      "mode" : 7,
+      "debug_info" : "model\/activation_12\/hard_swish\/Sigmoid",
+      "top" : "model\/activation_12\/hard_swish\/Sigmoid",
+      "type" : "activation",
+      "name" : "model\/activation_12\/hard_swish\/Sigmoid",
+      "beta" : 0.5
+    },
+    {
+      "bottom" : "model\/batch_normalization_12\/FusedBatchNormV3_nchw,model\/activation_12\/hard_swish\/Sigmoid",
+      "alpha" : 1,
+      "operation" : 1,
+      "weights" : {
+
+      },
+      "fused_relu" : 0,
+      "debug_info" : "model\/activation_12\/hard_swish\/mul",
+      "top" : "model\/activation_12\/hard_swish\/mul",
+      "type" : "elementwise",
+      "name" : "model\/activation_12\/hard_swish\/mul",
+      "beta" : 0
+    },
+    {
+      "pad_r" : 0,
+      "fused_relu" : 0,
+      "fused_tanh" : 0,
+      "debug_info" : "conv_transpose_0",
+      "pad_fill_mode" : 0,
+      "pad_b" : 0,
+      "pad_l" : 0,
+      "top" : "conv_transpose_0",
+      "K" : 8,
+      "blob_biases" : 143,
+      "stride_x" : 2,
+      "name" : "conv_transpose_0",
+      "deconv_out_height" : 320,
+      "has_batch_norm" : 0,
+      "type" : "deconvolution",
+      "n_groups" : 1,
+      "pad_t" : 0,
+      "stride_y" : 2,
+      "has_biases" : 1,
+      "C" : 1,
+      "bottom" : "model\/activation_12\/hard_swish\/mul",
+      "weights" : {
+
+      },
+      "Nx" : 4,
+      "pad_mode" : 1,
+      "deconv_out_width" : 192,
+      "pad_value" : 0,
+      "Ny" : 4,
+      "n_parallel" : 1,
+      "blob_weights_f16" : 145
+    },
+    {
+      "bottom" : "conv_transpose_0",
+      "weights" : {
+
+      },
+      "mode" : 3,
+      "debug_info" : "model\/output1\/Sigmoid",
+      "top" : "output",
+      "type" : "activation",
+      "name" : "model\/output1\/Sigmoid",
+      "attributes" : {
+        "is_output" : 1
+      }
+    }
+  ]
+}

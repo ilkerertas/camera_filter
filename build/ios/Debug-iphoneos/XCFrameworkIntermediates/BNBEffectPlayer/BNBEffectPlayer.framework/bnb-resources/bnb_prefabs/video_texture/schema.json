@@ -1,0 +1,40 @@
+{
+    "type": "object",
+    "description": "Place video texture on provided 3D model in GLTF format.",
+    "required": [
+        "video"
+    ],
+    "properties": {
+        "@mesh": {
+            "type": "string",
+            "description": "Path to a GLTF model. Note the leading `@` in the parameter, it is mandatory. Supported formats: `.glb`, `.gltf`."
+        },
+        "use_separate_alpha": {
+            "type": "bool",
+            "description": "If provided video will be combined (common video on the left and video's alpha on the right) this field must be set to `false`. If there will be two separate videos (common video and alpha) this field must be set to `true`."
+        },
+        "video": {
+            "type": "string",
+            "description": "Path to a video texture file. Note that if use_separate_alpha is set to `false`, this video must be split in half: left is the common video and right is the video's alpha. Information about supported formats can be find here [video formats](https://docs.banuba.com/far-sdk/tutorials/capabilities/technical_specification#video-formats-support)."
+        },
+        "alpha": {
+            "type": "string",
+            "description": "Path to a video texture alpha file. Note that if use_separate_alpha is set to `true`, this video will be used as the alpha for the video. Information about supported formats can be find here [video formats](https://docs.banuba.com/far-sdk/tutorials/capabilities/technical_specification#video-formats-support)."
+        },
+        "translation": {
+            "type": "string",
+            "default": "0 0 0",
+            "description": "Translate the model along _X_, _Y_, _Z_ axes (in millimetres)."
+        },
+        "scale": {
+            "type": "string",
+            "default": "1 1 1",
+            "description": "Scale along _X_, _Y_, _Z_ axes."
+        },
+        "rotation": {
+            "type": "string",
+            "default": "-90 0 0",
+            "description": "Rotation angles (in degrees) over _X_, _Y_, _Z_ axes. Note the default value."
+        }
+    }
+}

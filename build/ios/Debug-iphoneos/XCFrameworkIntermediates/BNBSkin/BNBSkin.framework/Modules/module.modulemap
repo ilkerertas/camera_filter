@@ -1,0 +1,4 @@
+framework module BNBSkin {
+  header "BNBSkin-Swift.h"
+  requires objc
+}

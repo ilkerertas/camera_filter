@@ -1,0 +1,104 @@
+{
+    "apply_order": 185,
+    "assets": {
+        "faces": {
+            "face:@face_idx": {
+                "index": @face_idx,
+                "mesh" : "face_stream:@face_idx"
+            }
+        },
+        "materials": {
+            "mat_video_texture": {
+                "path": "/bnb_prefabs/video_texture/shaders/mat_video_texture",
+                "built_in_samplers": [
+                    "bnb_BONES"
+                ],
+                "parameters" : {
+                    "use_alpha": {
+                        "type": "vec4",
+                        "value": [
+                            0,
+                            0,
+                            0,
+                            0
+                        ]
+                    }
+                },
+                "samplers": [
+                    {
+                        "image": "video_texture_src",
+                        "name": "bnb_VIDEO"
+                    },
+                    {
+                        "image": "alpha_texture_src",
+                        "name": "bnb_ALPHA"
+                    },
+                    {
+                        "name": "bnb_BONES"
+                    }
+                ],
+                "state": {
+                    "backfaces": false,
+                    "blend": "alpha",
+                    "colorwrite": true,
+                    "ztest": true,
+                    "zwrite": true
+                }
+            }
+        },
+        "media": {
+            "video_texture_src": {
+                "looped": false,
+                "play": false,
+                "type": "video"
+            },
+            "alpha_texture_src": {
+                "looped": false,
+                "play": false,
+                "type": "video"
+            }
+        },
+        "meshes": {
+            "face_stream:@face_idx": "$builtin$meshes/face.stream:@face_idx"
+        }
+    },
+    "components": {
+        "face_tracker:@face_idx": {
+            "face": "face:@face_idx",
+            "type": "face_tracker"
+        }
+    },    
+    "entities": {
+        "face_tracker:@face_idx": {
+            "components": ["face_tracker:@face_idx"]
+        },
+        "video_texture:@face_idx": {
+            "components": {
+                "mesh_instance": {
+                    "@mesh": "/bnb_prefabs/video_texture/meshes/quads.glb",
+                    "use_physics": false,
+                    "materials": ["mat_video_texture"]
+                },
+                "transformation_3d": {
+                    "@rotation": [0.0, 0.0, 0.0],
+                    "@scale": [1.0, 1.0, 1.0],
+                    "@translation": [0.0, 0.0, 0.0]
+                }
+            },
+            "layer": "video_texture:@face_idx"
+        }
+    },
+    "hierarchy": {
+        "face_tracker:@face_idx": ["video_texture:@face_idx"],
+        "root": ["face_tracker:@face_idx"]
+    },
+    "render_list": {
+        "default": [
+            {
+                "layer": "video_texture:@face_idx",
+                "render_target": "base_rt"
+            }
+        ]
+    },
+    "script": "/bnb_prefabs/video_texture/config.js"
+}
